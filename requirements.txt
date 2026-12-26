@@ -13,5 +13,7 @@ uvicorn
 pydantic
 pyyaml
 pytest
+python-multipart
+rapidocr-onnxruntime
 # optional, only for the text-embedding branch:
 # sentence-transformers

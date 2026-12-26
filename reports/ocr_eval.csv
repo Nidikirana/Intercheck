@@ -1,0 +1,4 @@
+image_name,engine,n_true,n_items_read,n_matched,n_correct,precision,recall,n_needs_review,missed_true_brands,extra_or_wrong_matches
+prescription_1.png,rapidocr,3,3,1,1,1.0000,0.3333,2,Dolo 650 Tablet; PAN 40 Tablet,
+prescription_2.jpg,rapidocr,2,3,0,0,0.0000,0.0000,3,Azithral 500 Tablet; Zerodol-P Tablet,
+prescription_3.png,rapidocr,3,2,1,1,1.0000,0.3333,1,Dolo 650 Tablet; Augmentin 625 Duo Tablet,

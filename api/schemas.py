@@ -72,3 +72,25 @@ class CheckResponse(BaseModel):
     disclaimer: str
     matched: list[MatchedMedicine]
     pairs: list[PairCheckResult]
+
+
+class BrandMatchCandidate(BaseModel):
+    brand: str
+    ingredients: list[str]
+    score: float = Field(..., ge=0.0, le=1.0)
+
+
+class PrescriptionParseItem(BaseModel):
+    raw_text: str
+    cleaned_text: str
+    best_match: BrandMatchCandidate | None = None
+    alternatives: list[BrandMatchCandidate] = Field(default_factory=list)
+    confidence: Literal["high", "medium", "low"]
+    needs_review: bool
+
+
+class PrescriptionParseResponse(BaseModel):
+    disclaimer: str
+    engine: Literal["rapidocr", "tesseract", "cloud", "none"]
+    items: list[PrescriptionParseItem] = Field(default_factory=list)
+    warnings: list[str] = Field(default_factory=list)

@@ -140,3 +140,49 @@ export const ABOUT_COPY = {
     },
   ],
 } as const;
+
+export const PRESCRIPTION_COPY = {
+  sectionTitle: "Or upload a prescription photo",
+  uploadButton: "Upload prescription photo",
+  dropHint: "Drop a JPG or PNG photo here, or use the button above.",
+  mobileHint: "On a phone, you can take a clear photo directly.",
+  privacyNote:
+    "Your photo is only held in memory while we read it. It is not saved in your browser.",
+  removePhoto: "Remove photo",
+  readingLabel: "Reading your prescription photo...",
+  panelTitle: "Medicines we found",
+  autoNotice:
+    "We read your prescription automatically and may have made mistakes. Please check every medicine name before continuing. Doses and timings are not used.",
+  demoBadge: "Demo data",
+  readFromImageLabel: "Read from photo:",
+  bestMatchLabel: "Closest match:",
+  noMatchLabel: "No close match found. Edit the text or skip this line.",
+  ingredientsLabel: "Ingredients:",
+  alternativesLabel: "Other possible matches",
+  selectPrompt: "Use match",
+  editButton: "Edit",
+  doneEditButton: "Done",
+  editPlaceholder: "Type a brand or generic name to search...",
+  needsReviewLabel: "Please check this one",
+  includeLabel: "Include",
+  addSelectedButton: "Add selected medicines",
+  noItemsSelected: "Select at least one medicine to add.",
+  tryAgainOrType: "try again or type the names yourself",
+  confidenceLabels: {
+    high: "High",
+    medium: "Medium",
+    low: "Low",
+  },
+  errors: {
+    no_medicines:
+      "We could not find any medicine names in that photo.",
+    unreadable:
+      "That photo could not be read clearly. Please use a sharper, well-lit image.",
+    file_too_large:
+      "That file is too large. Please pick a JPG or PNG photo that is 8 MB or smaller.",
+    wrong_type:
+      "That file type is not supported. Please choose a JPG or PNG photo.",
+    server_unavailable:
+      "The prescription reader service is not available right now.",
+  },
+} as const;

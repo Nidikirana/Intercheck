@@ -20,6 +20,7 @@ import {
   formatRoughGuessText,
 } from "../content/copy";
 import { SeverityBadge } from "./Badge";
+import PrescriptionUpload from "./PrescriptionUpload";
 
 const PRESETS = [
   {
@@ -155,6 +156,7 @@ export default function CheckPage({ useMock }) {
   const [openTech, setOpenTech] = useState({});
 
   const dropdownRef = useRef(null);
+  const searchInputRef = useRef(null);
 
   useEffect(() => {
     const handleOutside = (e) => {
@@ -209,6 +211,27 @@ export default function CheckPage({ useMock }) {
     setQuery("");
     setSuggestions([]);
     setDropdownOpen(false);
+    setCheckErr("");
+  };
+
+  const addMultipleMedicines = (items) => {
+    setSelectedMeds((prev) => {
+      const existing = new Set(prev.map((m) => m.name.toLowerCase()));
+      const next = [...prev];
+      for (const item of items) {
+        const cleanName = (item.name || "").trim();
+        if (!cleanName || existing.has(cleanName.toLowerCase())) continue;
+        existing.add(cleanName.toLowerCase());
+        next.push({
+          id: `${cleanName}-${Date.now()}-${Math.random()}`,
+          name: cleanName,
+          ingredientsOverride: item.ingredients ? [...item.ingredients] : null,
+          previewIngredients: item.ingredients ? [...item.ingredients] : [],
+        });
+      }
+      return next;
+    });
+    setResult(null);
     setCheckErr("");
   };
 
@@ -342,6 +365,7 @@ export default function CheckPage({ useMock }) {
                 aria-hidden="true"
               />
               <input
+                ref={searchInputRef}
                 id="medicine-search"
                 type="text"
                 value={query}
@@ -442,6 +466,12 @@ export default function CheckPage({ useMock }) {
             ))}
           </div>
         )}
+
+        <PrescriptionUpload
+          useMock={useMock}
+          onAddMedicines={addMultipleMedicines}
+          onFocusManualSearch={() => searchInputRef.current?.focus()}
+        />
       </section>
 
       {/* Step 2: Confirm Ingredients */}

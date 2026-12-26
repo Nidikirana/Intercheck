@@ -1,0 +1,64 @@
+{
+  "_mock": true,
+  "disclaimer": "Research prototype. Not medical advice. Extracted names may be wrong — please confirm every medicine against your prescription and ask a doctor or pharmacist.",
+  "engine": "rapidocr",
+  "items": [
+    {
+      "raw_text": "1. Tab. Augmentin 625 Duo",
+      "cleaned_text": "Augmentin 625 Duo",
+      "best_match": {
+        "brand": "Augmentin 625 Duo Tablet",
+        "ingredients": ["amoxicillin", "clavulanic acid"],
+        "score": 0.95
+      },
+      "alternatives": [
+        {
+          "brand": "Augmentin ES Oral Suspension",
+          "ingredients": ["amoxicillin", "clavulanic acid"],
+          "score": 0.855
+        },
+        {
+          "brand": "Augmentin Duo Oral Suspension",
+          "ingredients": ["amoxicillin", "clavulanic acid"],
+          "score": 0.855
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false
+    },
+    {
+      "raw_text": "2. Tab. Ecosprin 75",
+      "cleaned_text": "Ecosprin",
+      "best_match": {
+        "brand": "Ecosprin 75 Tablet",
+        "ingredients": ["aspirin"],
+        "score": 0.9
+      },
+      "alternatives": [
+        {
+          "brand": "Ecosprin 150 Tablet",
+          "ingredients": ["aspirin"],
+          "score": 0.9
+        },
+        {
+          "brand": "Ecosprin 325 Tablet",
+          "ingredients": ["aspirin"],
+          "score": 0.9
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false
+    },
+    {
+      "raw_text": "3. Cap. Pan 40",
+      "cleaned_text": "Pan 40",
+      "best_match": null,
+      "alternatives": [],
+      "confidence": "low",
+      "needs_review": true
+    }
+  ],
+  "warnings": [
+    "Demo data shown because the prescription reader API is not running."
+  ]
+}

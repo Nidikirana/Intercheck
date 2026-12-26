@@ -48,6 +48,24 @@ GET /api/metrics ->
  "calibration": {"bins": [...], "observed": [...], "before": [...], "after": [...]},
  "risk_coverage": {"S0": {"coverage": [...], "accuracy": [...]}, "S1": {...}, "S2": {...}}}
 
+POST /api/prescription/parse
+request: multipart/form-data with field "file" (JPEG or PNG, max 8 MB; processed in memory only)
+response:
+{
+  "disclaimer": "Research prototype. Not medical advice. Extracted names may be wrong — please confirm every medicine against your prescription and ask a doctor or pharmacist.",
+  "engine": "rapidocr",             // "rapidocr" | "tesseract" | "cloud" | "none"
+  "items": [{
+    "raw_text": "...",
+    "cleaned_text": "...",
+    "best_match": {"brand": "Augmentin 625 Duo Tablet", "ingredients": ["amoxicillin", "clavulanic acid"], "score": 0.95}, // or null
+    "alternatives": [{"brand": "...", "ingredients": ["..."], "score": 0.86}], // up to 3
+    "confidence": "high",           // "high" (>=0.90) | "medium" (0.75..0.90) | "low" (<0.75)
+    "needs_review": false           // true for medium and low
+  }],
+  "warnings": ["..."]
+}
+Notes: never returns patient names, doctor details, doses, or timings. Errors return clear HTTP 4xx/503 plain-language messages.
+
 ## Mock data rules
 - Put mock responses in frontend/mock/ and mark every file with "_mock": true. Mock numbers are placeholders and must be visibly labelled "Demo data" in the UI until the real API is connected.
 - Real recorded examples you may use for "known" pairs (from DDInter): warfarin + acetylsalicylic acid (Major), ibuprofen + acetylsalicylic acid (Major), ketorolac + ibuprofen (Major), amlodipine + simvastatin (Major), azithromycin + erythromycin (Moderate). Brand example from the Indian Medicine Dataset: Augmentin 625 Duo Tablet = amoxycillin + clavulanic acid.
