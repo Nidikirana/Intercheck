@@ -1,0 +1,265 @@
+INTERCHECK: COMPLETE PROJECT REPORT FOR PRESENTATION (PPT) AND WRITTEN REPORT
+Plain-text unformatted compilation of all verified facts, methods, numbers, architecture, and limitations.
+
+================================================================================
+1. PROJECT TITLE AND ONE-LINE SUMMARY
+================================================================================
+Title: InterCheck: Cold-Start-Aware Drug Interaction Severity Prediction with Uncertainty Abstention and Indian Brand-Name Support
+
+One-line summary:
+InterCheck is a research-prototype drug interaction checking tool where a user enters Indian brand-name medicines or generic drug names, confirms the resolved active ingredients, sees recorded interaction severity ratings from DDInter v1 where available, and receives a calibrated computer probability estimate (or an Unknown abstention) for unrecorded pairs.
+
+Important disclaimer and wording rules:
+- Research prototype, not medical advice.
+- "Interaction" means a pair that may need medical attention; the dataset cannot separate beneficial synergy from harm.
+- A missing record in DDInter v1 or "no interaction predicted" NEVER means a combination is safe.
+- Many well-known clinical interactions are missing from DDInter v1 (for example: sertraline + tramadol, digoxin + amiodarone, lithium + haloperidol).
+
+================================================================================
+2. PROBLEM STATEMENT AND MOTIVATION
+================================================================================
+Clinical motivation:
+Patients and pharmacists in India frequently encounter prescriptions written with local commercial brand names (such as Augmentin 625 Duo Tablet, Azithral 500 Tablet, Zerodol-P Tablet, or Dolo 650 Tablet) rather than international generic ingredient names. Checking interactions across multi-ingredient combination brands requires first mapping brand names to normalized active ingredients.
+
+Machine learning motivation (the cold-start problem):
+Standard drug-interaction databases are incomplete, and many drugs have very few recorded interaction partners (the long tail). A model that simply memorizes drug popularity or drug IDs performs well when both drugs were heavily seen during training (warm start, S0), but collapses to pure guessing when tested on completely new or unseen drugs (cold start, S2). Furthermore, when an interaction model is uncertain, forcing a binary answer can mislead users; abstaining as Unknown when confidence is low improves reliability on retained predictions.
+
+================================================================================
+3. SYSTEM ARCHITECTURE AND WORKFLOW
+================================================================================
+End-to-end pipeline:
+Step 1: Data ingestion and cleaning (Phase 2 scripts, pre-generated and verified in Stage 2).
+- Indian medicines are parsed into unique active ingredients (using salt_composition when present, else short_composition1 and short_composition2).
+- DDInter v1 files (8 ATC-letter CSVs: A, B, D, H, L, P, R, V) are deduplicated into unique unordered pairs and unique drug IDs.
+- Chemical SMILES strings are fetched from PubChem PUG REST API.
+
+Step 2: Exploratory Data Analysis (Stage 3).
+- Analyzed partner degree distribution (long tail), severity breakdown, source-file overlap, low-degree drugs, Indian ingredient match coverage, and PubChem structure coverage.
+
+Step 3: Structure preparation (Stage 4 - Partial on Windows).
+- Joined PubChem SMILES to all 1,939 DDInter drugs in data/processed/drugs_with_structure.csv.
+- Flagged multi-fragment SMILES and excluded 287 drugs without PubChem SMILES.
+
+Step 4: Drug-wise splitting and symmetric feature engineering (Stages 5 and 6).
+- Partitioned drugs (not random pairs) into 70% train, 10% validation, and 20% test across 3 random seeds (42, 123, 2024).
+- Constructed S0 (both drugs seen in training), S1 (one unseen drug), and S2 (both unseen drugs) splits.
+- Engineered strictly symmetric pair features [u + v, |u - v|, u * v] so pair (A, B) and pair (B, A) produce identical feature vectors.
+
+Step 5: Model training, evaluation, calibration, and abstention (Stages 7, 8, and 9).
+- Trained Majority baseline, Drug-popularity baseline, Logistic Regression, Random Forest, LightGBM, XGBoost, MLP, and Proposed ensemble (LightGBM + MLP) across 3 seeds.
+- Selected hyperparameters and ensemble weights strictly on validation drugs.
+- Calibrated predicted probabilities on validation drugs and selected an abstention confidence threshold |p - 0.5| >= 0.3597 on validation (targeting 70% validation coverage).
+
+Step 6: Explanations and Indian brand-name resolution (Stages 10 and 11).
+- Built a fast SQLite index (indian_brands.sqlite) over 253,973 Indian medicine products with salt normalization (norm_name) and rapidfuzz fuzzy matching.
+- Added LightGBM SHAP feature attributions and SMILES 3-gram Jaccard partner-analog lookups inside a collapsed reviewer section.
+
+Step 7: Web application (Stage 12 FastAPI backend + React/Vite/Tailwind/Recharts frontend).
+- FastAPI serves /api/medicines/search, /api/check, /api/metrics, and /api/health.
+- React frontend provides three pages: Check medicines, How well it works (Evidence), and About, plus print/save-as-PDF support, dark mode, plain-language DDInter severity descriptions, and an automated content guardrail script (npm run check:content).
+
+================================================================================
+4. DATASETS AND EXPLORATORY DATA ANALYSIS (VERIFIED NUMBERS)
+================================================================================
+4.1 DDInter v1 Dataset:
+- Source: 8 CSV files (ddinter_downloads_code_A, B, D, H, L, P, R, V).
+- Unique unordered drug pairs: 160,235 (deduplicated from 222,383 per-file memberships).
+- Unique DDInter drug IDs: 1,939 (320,470 total drug-partner endpoints).
+- Severity distribution across all 160,235 pairs:
+  - Moderate: 96,675 pairs (60.33%)
+  - Unknown (not rated): 29,813 pairs (18.61%)
+  - Major: 26,914 pairs (16.80%)
+  - Minor: 6,833 pairs (4.26%)
+- Known-severity subset (excluding Unknown): 130,422 pairs (81.39% of all pairs).
+- Binary classification target (Major vs Moderate + Minor among known-severity pairs):
+  - Positive class (Major): 26,914 pairs (20.64%)
+  - Negative class (Moderate + Minor): 103,508 pairs (79.36%)
+  - Note: Because ~79.36% of known pairs are not Major, a naive rule that always predicts "not Major" is correct roughly 80% of the time in accuracy, which is why AUPRC and AUROC are more informative than raw accuracy.
+
+4.2 Partners Per Drug (Long-Tail Degree Distribution):
+- Minimum partners: 1
+- 25th percentile (P25): 43 partners
+- Median: 125 partners
+- Mean: 165.28 partners (standard deviation 158.72)
+- 75th percentile (P75): 237 partners
+- 90th percentile (P90): 374 partners
+- 95th percentile (P95): 476 partners
+- Maximum partners: 910 (Dexamethasone, DDInter513)
+- Top 5 hub drugs: Dexamethasone (910), Tacrolimus (866), Warfarin (864), Promethazine (832), Clarithromycin (822).
+- Hub concentration: The top 10% highest-degree drugs (194 drugs) account for 31.63% of all partner connections.
+- Drugs with few partners (cold-start tail):
+  - Exactly 1 partner: 61 drugs (3.15%)
+  - 2 or fewer partners: 94 drugs (4.85%)
+  - 5 or fewer partners: 164 drugs (8.46%)
+  - 10 or fewer partners: 217 drugs (11.19%)
+  - 20 or fewer partners: 315 drugs (16.25%)
+
+4.3 Pairs by DDInter Source File (ATC Code Letters):
+- File L: 65,389 pairs present (47,974 exclusive; 17,415 shared)
+- File A: 56,367 pairs present (30,224 exclusive; 26,143 shared)
+- File R: 30,563 pairs present (13,717 exclusive; 16,846 shared)
+- File D: 25,681 pairs present (6,616 exclusive; 19,065 shared)
+- File B: 15,140 pairs present (7,422 exclusive; 7,718 shared)
+- File V: 12,024 pairs present (4,605 exclusive; 7,419 shared)
+- File H: 11,727 pairs present (3,377 exclusive; 8,350 shared)
+- File P: 5,492 pairs present (2,474 exclusive; 3,018 shared)
+- Multi-file overlap: 116,409 pairs (72.65%) appear in 1 file; 32,783 (20.46%) in 2 files; 5,467 (3.41%) in 3 files; 4,028 (2.51%) in 4 files; 1,393 (0.87%) in 5 files; 155 (0.10%) in 6 files.
+
+4.4 Indian Medicine Dataset (MIT Licence) and Ingredient Coverage:
+- Total products: 253,973 Indian brand-name medicines.
+- Rows with full salt_composition field: 7,488 (remaining rows rely on short_composition1 and short_composition2, up to 2 ingredients).
+- Unique normalized ingredient names extracted: 1,721 (representing 367,010 total product-ingredient mentions).
+- Direct match to DDInter: 952 out of 1,721 unique ingredient names (55.32%), covering 272,075 out of 367,010 product-ingredient mentions (74.13%).
+- Unmatched Indian ingredients: 769 names (94,935 mentions, 25.87%).
+- Top unmatched Indian ingredients by product count:
+  1. aceclofenac (9,126 products; PubChem ok)
+  2. domperidone (9,019 products; PubChem ok)
+  3. methylcobalamin (4,060 products; PubChem ok)
+  4. sulbactam (3,858 products; PubChem ok)
+  5. ambroxol (3,462 products; PubChem ok)
+  6. nimesulide (3,393 products; PubChem ok)
+  7. ornidazole (3,362 products; PubChem ok)
+- Key finding: 537 of the 769 unmatched Indian ingredient names have valid PubChem SMILES in pubchem_indian.csv, covering 86,907 of 94,935 unmatched mentions (91.54%). This means the ML model can still produce a rough guess for common Indian ingredients like aceclofenac even when they are missing from DDInter.
+
+4.5 PubChem Structure Lookup Coverage:
+- pubchem_ddinter.csv (1,806 lookup names): 1,532 ok (84.83%), 272 not_found, 2 failed.
+- Joined to all 1,939 DDInter drug IDs: 1,652 ok with SMILES (85.20%), 284 not_found, 3 failed (287 total without PubChem SMILES).
+- pubchem_indian.csv (1,721 Indian ingredients): 1,419 ok (82.45%), 302 not_found.
+- Pair-level structure coverage before RDKit cleaning: 132,703 of 160,235 all pairs (82.82%) and 103,989 of 130,422 known-severity pairs (79.73%) have PubChem SMILES on both drugs.
+
+================================================================================
+5. STRUCTURE PREPARATION, SPLITTING, AND FEATURE ENGINEERING (STAGES 4-6)
+================================================================================
+5.1 Stage 4 Partial Structure Handling (Important Technical Constraint):
+- On the Windows 11 development environment (Python 3.12), Windows Application Control blocked unsigned native DLLs required by RDKit (rdBase) and pandas (np_datetime).
+- Because Windows security settings were strictly preserved (not disabled or bypassed), RDKit chemical standardization (salt removal, largest-fragment selection, RDKit valence checks, and RDKit canonical SMILES) could not be executed.
+- Rather than fabricating RDKit canonical SMILES or using unreliable chemical approximations, Stage 4 preserves the raw PubChem SMILES verbatim in drugs_with_structure.csv, leaves canonical_smiles blank, marks 1,652 drugs as pending_rdkit (explicitly flagging 107 multi-fragment dot-separated SMILES), and excludes 287 drugs lacking PubChem SMILES (no_pubchem_structure, such as vaccines, insulins, monoclonal antibodies like Ixekizumab, Heparin, and herbal extracts).
+
+5.2 Stage 5 Drug-Wise S0 / S1 / S2 Splits:
+- Modeling cohort: 103,989 known-severity pairs across 1,606 active drugs that have PubChem SMILES.
+- Seeds: 42, 123, 2024.
+- Drug-level split: ~70% train drugs (1,124), ~10% validation drugs (161), ~20% test drugs (321).
+- Pair partitions (example counts from Seed 42):
+  - train: 40,391 pairs (both drugs in train_drugs, 8,694 Major = 21.52%)
+  - val_S0: 5,043 pairs; val_S1: 15,015 pairs; val_S2: 1,127 pairs
+  - test_S0 (both drugs known/seen in training, pair held out): 5,048 pairs (20.66% Major)
+  - test_S1 (one unseen test drug + one seen training drug): 28,882 pairs (20.24% Major)
+  - test_S2 (both drugs unseen test drugs): 4,122 pairs (19.82% Major)
+- Leakage guarantee: Verified by pytest that zero validation or test drugs appear anywhere in training pairs, and every S0 pair has both drugs seen in training.
+- Near-duplicate filter (>0.85 Tanimoto similarity): Marked blocked_rdkit because RDKit Morgan fingerprints were unavailable; unfiltered split results are reported honestly.
+
+5.3 Stage 6 Symmetric Features:
+- Because RDKit Morgan 2048-bit fingerprints and RDKit descriptors were blocked, models were trained on explicitly labeled PubChem SMILES text features (smiles_char_ngram_v1_rdkit_blocked).
+- Per-drug vector (134 features): 128 TF-IDF character 2-to-4-gram features fit strictly on training drugs' SMILES + 6 exact syntactic counts from the SMILES string (log length, aromatic atom count, halogen count, ring-closure digit count, branch count, multi-fragment dot indicator), standardized on training drugs.
+- Symmetric pair vector (402 features): [u + v, |u - v|, u * v]. Verified by pytest to be bit-for-bit identical for (A, B) and (B, A).
+
+================================================================================
+6. MODEL RESULTS, EVALUATION, AND CALIBRATION (STAGES 7-9)
+================================================================================
+6.1 Three-Seed Model Comparison (Mean across seeds 42, 123, 2024):
+
+1. Majority baseline:
+- S0 (Both medicines known): AUPRC 0.2014, AUROC 0.5000, Recall Major 0.0000, Macro F1 0.2848
+- S1 (One medicine new): AUPRC 0.2011, AUROC 0.5000, Recall Major 0.0000, Macro F1 0.2840
+- S2 (Both medicines new): AUPRC 0.1972, AUROC 0.5000, Recall Major 0.0000, Macro F1 0.2841
+
+2. Drug-popularity baseline (each drug's smoothed Major rate in training; global rate for unseen drugs):
+- S0: AUPRC 0.7317 (std 0.0320), AUROC 0.9000 (std 0.0064), Recall Major 0.7745, Macro F1 0.4189
+- S1: AUPRC 0.5153 (std 0.0074), AUROC 0.7911 (std 0.0048), Recall Major 0.4570, Macro F1 0.3713
+- S2: AUPRC 0.1972 (std 0.0137), AUROC 0.5000 (std 0.0000), Recall Major 0.0000, Macro F1 0.2841
+- S0-to-S2 gap: AUPRC drops by 0.5345; AUROC drops by 0.4000 (collapses to pure chance on unseen drugs).
+
+3. Logistic Regression:
+- S0: AUPRC 0.4953, AUROC 0.7770, Recall Major 0.6428, Macro F1 0.4763
+- S1: AUPRC 0.3679, AUROC 0.6901, Recall Major 0.5521, Macro F1 0.4160
+- S2: AUPRC 0.2752, AUROC 0.6070, Recall Major 0.4788, Macro F1 0.3649
+- S0-to-S2 gap: AUPRC 0.2201, AUROC 0.1700.
+
+4. Random Forest:
+- S0: AUPRC 0.7744, AUROC 0.9198, Recall Major 0.7524, Macro F1 0.7320
+- S1: AUPRC 0.5764, AUROC 0.8202, Recall Major 0.5475, Macro F1 0.6171
+- S2: AUPRC 0.3364, AUROC 0.6861, Recall Major 0.3209, Macro F1 0.4816
+- S0-to-S2 gap: AUPRC 0.4380, AUROC 0.2337.
+
+5. LightGBM:
+- S0: AUPRC 0.8356, AUROC 0.9452, Recall Major 0.8388, Macro F1 0.7320
+- S1: AUPRC 0.5969, AUROC 0.8352, Recall Major 0.5815, Macro F1 0.6171
+- S2: AUPRC 0.3401, AUROC 0.6869, Recall Major 0.3150, Macro F1 0.4816
+- S0-to-S2 gap: AUPRC 0.4955, AUROC 0.2583.
+
+6. XGBoost:
+- S0: AUPRC 0.7846, AUROC 0.9264, Recall Major 0.7992, Macro F1 0.7320
+- S1: AUPRC 0.5661, AUROC 0.8189, Recall Major 0.5612, Macro F1 0.6171
+- S2: AUPRC 0.3275, AUROC 0.6813, Recall Major 0.3345, Macro F1 0.4816
+- S0-to-S2 gap: AUPRC 0.4571, AUROC 0.2451.
+
+7. MLP (2-layer neural network 128-64):
+- S0: AUPRC 0.7679, AUROC 0.9175, Recall Major 0.7792, Macro F1 0.7320
+- S1: AUPRC 0.5017, AUROC 0.7782, Recall Major 0.5534, Macro F1 0.6171
+- S2: AUPRC 0.2876, AUROC 0.6274, Recall Major 0.3559, Macro F1 0.4816
+- S0-to-S2 gap: AUPRC 0.4803, AUROC 0.2901.
+
+8. Proposed Ensemble (0.8 LightGBM + 0.2 MLP, blend weight tuned on validation AUPRC):
+- S0: AUPRC 0.8429 (std 0.0235), AUROC 0.9475 (std 0.0054), Recall Major 0.8274, Macro F1 0.7320
+- S1: AUPRC 0.5989 (std 0.0306), AUROC 0.8356 (std 0.0130), Recall Major 0.5664, Macro F1 0.6171
+- S2: AUPRC 0.3409 (std 0.0187), AUROC 0.6855 (std 0.0187), Recall Major 0.3055, Macro F1 0.4816
+- S0-to-S2 gap: AUPRC 0.5020, AUROC 0.2620.
+- Key takeaway: On completely unseen drugs (S2), the Proposed model beats the Drug-popularity baseline by +0.1437 AUPRC (0.3409 vs 0.1972) and +0.1855 AUROC (0.6855 vs 0.5000), though performance is still substantially lower on S2 than on S0.
+
+6.2 Calibration and Uncertainty Abstention (Seed 42):
+- Calibration methods compared on validation set: Temperature scaling (val ECE 0.01608) vs Isotonic regression (val ECE 0.00004, vs raw val ECE 0.02160). Isotonic regression was selected strictly on validation.
+- Held-out test ECE results:
+  - Overall test ECE: 0.02786 before -> 0.03590 after.
+  - S0 ECE: 0.04308 before -> 0.03338 after (improved).
+  - S1 ECE: 0.02980 before -> 0.03593 after.
+  - S2 ECE: 0.07433 before -> 0.09473 after.
+  - Honest observation: Although isotonic regression fit validation almost perfectly, it slightly overfit validation bins and did not improve average error on the combined test set (which the Evidence page reports explicitly).
+- Abstention threshold chosen on validation (70% validation coverage): |p - 0.5| >= 0.3597.
+- Risk-coverage accuracy on retained (non-abstained) pairs:
+  - S0: 99.17% at 50% coverage, 97.14% at 70% coverage, 94.61% at 90% coverage, 91.26% at 100% coverage.
+  - S1: 95.60% at 50% coverage, 91.87% at 70% coverage, 87.51% at 90% coverage, 84.41% at 100% coverage.
+  - S2: 89.86% at 50% coverage, 86.10% at 70% coverage, 81.75% at 90% coverage, 78.75% at 100% coverage.
+
+================================================================================
+7. INDIAN BRAND-NAME MAPPING, API, AND FRONTEND SAFETY GUARDRAILS
+================================================================================
+7.1 Brand Resolution (Stage 11):
+- Indexed 253,973 Indian medicine products into indian_brands.sqlite for sub-10ms autocomplete.
+- Ingredient resolution pipeline: extract salt_composition (else short_composition1/2), strip dosage strengths in parentheses, normalize salts and British/American synonyms (such as paracetamol -> acetaminophen, amoxycillin -> amoxicillin, salbutamol -> albuterol), match exact DDInter normalized names, fall back to rapidfuzz WRatio (>= 80), and fall back to pubchem_indian.csv SMILES for unmatched Indian ingredients.
+- Stratified 100-brand evaluation (brand_mapping_check_100.csv): 81.0% of brands had all ingredients mapped to DDInter; 88.0% had at least one ingredient mapped; 85.03% of 167 total ingredient slots matched DDInter (123 exact, 19 fuzzy, 25 unmatched).
+
+7.2 Backend API (Stage 12 - FastAPI):
+- GET /api/health -> readiness probe.
+- GET /api/medicines/search?q=... -> returns matching brand names and normalized active ingredients.
+- POST /api/check -> resolves brands (or applies user ingredients_override), evaluates every distinct pair via DDInter v1 lookup or calibrated model hint/abstention, validates against empty or single-ingredient inputs (HTTP 422), and returns structured results.
+- GET /api/metrics -> serves saved 3-seed metrics, calibration arrays, and risk-coverage curves from reports/metrics_summary.json.
+- End-to-end sample checks verified live on HTTP 200:
+  - Augmentin 625 Duo Tablet + Warfarin -> amoxicillin + warfarin: Known (Moderate); clavulanic acid + warfarin: Hint (p = 0.1403 / about 14 in 100).
+  - Azithral 500 Tablet + Erythromycin -> azithromycin + erythromycin: Known (Moderate).
+  - Zerodol-P Tablet + Warfarin -> acetaminophen + warfarin: Known (Moderate); aceclofenac + warfarin: Hint (p = 0.1403 / about 14 in 100).
+  - Warfarin + Acetylsalicylic acid + Ibuprofen -> all 3 pairs Known (Major).
+  - Amlodipine + Simvastatin + Dolo 650 Tablet -> amlodipine + simvastatin: Known (Major); simvastatin + acetaminophen: Known (Unknown / Not rated); amlodipine + acetaminophen: Hint (p = 0.0116).
+
+7.3 Frontend Design, Verified DDInter Wording, and Medical-Content Guardrail:
+- Three pages: Check medicines, How well it works (Evidence), and About, plus light/dark mode and Print / save as PDF stylesheet.
+- Verified DDInter severity badges and exact texts (icon + text, never color alone): Major (red), Moderate (amber), Minor (blue), Not rated (grey).
+- Centralized medical copy in frontend/src/content/copy.ts so UI components contain no hard-coded medical claims.
+- Automated guardrail script (npm run check:content) blocks forbidden words (safe, dangerous, bad, avoid, should not, take with, hours apart, dose, alternative) outside controlled copy.ts wording.
+- Raw API note and explanation fields are kept strictly inside a collapsed "Technical details (for reviewers)" section, labeled "Automatically generated, may be wrong", and never paraphrased.
+
+================================================================================
+8. VERIFICATION SUMMARY AND LIMITATIONS
+================================================================================
+Verification results:
+- Backend and pipeline tests (pytest -v tests): 14/14 passed (covering Stage 3 EDA counts/wording, Stage 4 structure schema/honesty, Stage 5 split leakage & S0/S1/S2 definitions, Stage 6 exact pair symmetry, Stage 10-11 brand & Jaccard helpers, and Stage 12 API schemas/validation).
+- Frontend content guardrail (npm run check:content): Passed with 0 violations across frontend/src.
+- Frontend production build (npm run build): Built cleanly with Vite 6.4.6.
+- Live E2E check: FastAPI backend + Vite preview server + CORS + 5 real prescriptions verified on HTTP 200.
+
+Honest limitations to highlight in your presentation and report:
+1. RDKit and pandas DLLs were blocked on Windows 11 by Application Control, so chemical standardization (salt removal, largest fragment, canonical SMILES), Morgan 2048-bit fingerprints, RDKit descriptors, >0.85 Tanimoto near-duplicate filtering, and RDKit substructure drawings were not executed; SMILES character n-grams were used instead.
+2. DDInter v1 is incomplete (well-known clinical interactions such as sertraline + tramadol are absent), so unrecorded never means fine or safe.
+3. 29,813 Unknown-severity pairs were excluded from severity training.
+4. 287 DDInter drugs (vaccines, biologics, insulins, herbals) lack PubChem SMILES and cannot be scored by the computer model.
+5. Model performance drops significantly on unseen drugs (S2 AUPRC 0.3409 vs S0 AUPRC 0.8429), and isotonic calibration did not improve overall test ECE.
+6. DDInter ratings are subjective pharmacist judgements and do not replace medical advice, patient history, or dosing context.

@@ -1,0 +1,51 @@
+ingredient,ingredient_norm,n_products,pct_all_mentions,pubchem_status
+aceclofenac,aceclofenac,9126,2.487,ok
+domperidone,domperidone,9019,2.457,ok
+methylcobalamin,methylcobalamin,4060,1.106,ok
+sulbactam,sulbactam,3858,1.051,ok
+ambroxol,ambroxol,3462,0.943,ok
+nimesulide,nimesulide,3393,0.924,ok
+ornidazole,ornidazole,3362,0.916,ok
+guaifenesin,guaifenesin,2371,0.646,ok
+thiocolchicoside,thiocolchicoside,2131,0.581,ok
+tazobactum,tazobactam,2113,0.576,ok
+etoricoxib,etoricoxib,2003,0.546,ok
+serratiopeptidase,serratiopeptidase,1876,0.511,ok
+levosulpiride,levosulpiride,1760,0.48,ok
+lactobacillus,lactobacillus,1493,0.407,not_found
+nandrolone decanoate,nandrolone decanoate,1478,0.403,ok
+drotaverine,drotaverine,1258,0.343,ok
+voglibose,voglibose,1102,0.3,ok
+luliconazole,luliconazole,1068,0.291,ok
+bromhexine,bromhexine,1061,0.289,ok
+trypsin,trypsin,1044,0.284,not_found
+bromelain,bromelain,1023,0.279,not_found
+betahistine,betahistine,1010,0.275,ok
+aspirin,aspirin,1009,0.275,ok
+vitamin b6,vitamin b6,945,0.257,ok
+tricholine citrate,tricholine,923,0.251,ok
+cilnidipine,cilnidipine,915,0.249,ok
+teneligliptin,teneligliptin,876,0.239,ok
+beclometasone,beclometasone,872,0.238,ok
+vildagliptin,vildagliptin,848,0.231,ok
+gliclazide,gliclazide,815,0.222,ok
+piracetam,piracetam,797,0.217,ok
+mometasone,mometasone,764,0.208,ok
+citicoline,citicoline,749,0.204,ok
+diacerein,diacerein,722,0.197,ok
+oxetacaine,oxetacaine,691,0.188,ok
+acebrophylline,acebrophylline,640,0.174,ok
+roxithromycin,roxithromycin,611,0.166,ok
+divalproex,divalproex,520,0.142,ok
+etizolam,etizolam,512,0.14,ok
+povidone iodine,povidone iodine,494,0.135,ok
+flunarizine,flunarizine,478,0.13,ok
+lornoxicam,lornoxicam,475,0.129,ok
+carboxymethylcellulose,carboxymethylcellulose,440,0.12,not_found
+cinnarizine,cinnarizine,429,0.117,ok
+itopride,itopride,424,0.116,ok
+ethamsylate,ethamsylate,420,0.114,ok
+sodium valproate,valproate,411,0.112,ok
+alpha-beta arteether,alpha-beta arteether,387,0.105,not_found
+permethrin,permethrin,383,0.104,ok
+vitamin d3,vitamin d3,367,0.1,ok

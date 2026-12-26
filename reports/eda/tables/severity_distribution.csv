@@ -1,0 +1,5 @@
+severity,n_pairs,pct_all_pairs,pct_known_pairs
+Major,26914,16.8,20.64
+Moderate,96675,60.33,74.12
+Minor,6833,4.26,5.24
+Unknown,29813,18.61,

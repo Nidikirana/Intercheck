@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+rdkit
+requests
+rapidfuzz
+shap
+matplotlib
+fastapi
+uvicorn
+pydantic
+pyyaml
+pytest
+# optional, only for the text-embedding branch:
+# sentence-transformers

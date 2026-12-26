@@ -1,0 +1,4 @@
+dataset,total,ok,not_found,other,other_breakdown,ok_pct,not_found_pct
+pubchem_ddinter_lookup,1806,1532,272,2,{'failed': 2},84.83,15.06
+ddinter_drugs_joined,1939,1652,284,3,{'failed': 3},85.2,14.65
+pubchem_indian_lookup,1721,1419,302,0,{},82.45,17.55

@@ -1,0 +1,165 @@
+drug_id,name,n_partners,name_norm,lookup_name
+DDInter26,Acyclovir (topical),1,acyclovir,Acyclovir
+DDInter97,Anidulafungin,1,anidulafungin,Anidulafungin
+DDInter152,Azelaic acid (topical),1,azelaic acid,Azelaic acid
+DDInter155,Azelastine (ophthalmic),1,azelastine,Azelastine
+DDInter169,Beclomethasone dipropionate (nasal),1,beclomethasone,Beclomethasone dipropionate
+DDInter180,Benzalkonium (topical),1,benzalkonium,Benzalkonium
+DDInter185,Benzonatate,1,benzonatate,Benzonatate
+DDInter227,Bremelanotide,1,bremelanotide,Bremelanotide
+DDInter345,Cetylpyridinium (topical),1,cetylpyridinium,Cetylpyridinium
+DDInter372,Chorionic Gonadotropin (Human),1,chorionic gonadotropin,Chorionic Gonadotropin
+DDInter391,Citrus bioflavonoids,1,citrus bioflavonoids,Citrus bioflavonoids
+DDInter400,Clioquinol (topical),1,clioquinol,Clioquinol
+DDInter409,Clomifene,1,clomifene,Clomifene
+DDInter483,Dasabuvir,1,dasabuvir,Dasabuvir
+DDInter494,Dehydrocholic acid,1,dehydrocholic acid,Dehydrocholic acid
+DDInter529,"Dextrose, unspecified form",1,"dextrose, unspecified form","Dextrose, unspecified form"
+DDInter552,Difluprednate (ophthalmic),1,difluprednate,Difluprednate
+DDInter587,Dornase alfa,1,dornase alfa,Dornase alfa
+DDInter643,Enfuvirtide,1,enfuvirtide,Enfuvirtide
+DDInter663,Ergoloid mesylate,1,ergoloid,Ergoloid mesylate
+DDInter710,Factor XIII (human),1,factor xiii,Factor XIII
+DDInter733,Fibrinogen human,1,fibrinogen human,Fibrinogen human
+DDInter739,Flax seed,1,flax seed,Flax seed
+DDInter772,Follitropin,1,follitropin,Follitropin
+DDInter773,Fomepizole,1,fomepizole,Fomepizole
+DDInter823,Glatiramer,1,glatiramer,Glatiramer
+DDInter838,Gonadorelin,1,gonadorelin,Gonadorelin
+DDInter861,Hexachlorophene (topical),1,hexachlorophene,Hexachlorophene
+DDInter862,Hexaminolevulinate,1,hexaminolevulinate,Hexaminolevulinate
+DDInter910,Imiglucerase,1,imiglucerase,Imiglucerase
+DDInter968,Ipecac,1,ipecac,Ipecac
+DDInter999,Ivermectin (topical),1,ivermectin,Ivermectin
+DDInter1100,Lubiprostone,1,lubiprostone,Lubiprostone
+DDInter1107,Lutein,1,lutein,Lutein
+DDInter1121,Manganese (chloride),1,manganese,Manganese
+DDInter1122,Manganese (sulfate),1,manganese,Manganese
+DDInter1148,Menotropins,1,menotropins,Menotropins
+DDInter1216,Migalastat,1,migalastat,Migalastat
+DDInter1218,Miglustat,1,miglustat,Miglustat
+DDInter1219,Milk thistle,1,milk thistle,Milk thistle
+DDInter1273,Nedocromil,1,nedocromil,Nedocromil
+DDInter1310,Norelgestromin,1,norelgestromin,Norelgestromin
+DDInter1373,Oxyquinoline (topical),1,oxyquinoline,Oxyquinoline
+DDInter1403,Pegaptanib (ophthalmic),1,pegaptanib,Pegaptanib
+DDInter1418,Penciclovir (topical),1,penciclovir,Penciclovir
+DDInter1434,Pertuzumab,1,pertuzumab,Pertuzumab
+DDInter1483,Plecanatide,1,plecanatide,Plecanatide
+DDInter1551,Pyrophosphoric acid,1,pyrophosphoric acid,Pyrophosphoric acid
+DDInter1558,Quinupristin,1,quinupristin,Quinupristin
+DDInter1617,Romiplostim,1,romiplostim,Romiplostim
+DDInter1669,Silver (topical),1,silver,Silver
+DDInter1688,Sodium glycerophosphate,1,glycerophosphate,Sodium glycerophosphate
+DDInter1706,Spectinomycin,1,spectinomycin,Spectinomycin
+DDInter1720,Sulfacetamide (ophthalmic),1,sulfacetamide,Sulfacetamide
+DDInter1786,Tetrofosmin,1,tetrofosmin,Tetrofosmin
+DDInter1794,Thimerosal (topical),1,thimerosal,Thimerosal
+DDInter1813,Tioconazole,1,tioconazole,Tioconazole
+DDInter1869,Triheptanoin,1,triheptanoin,Triheptanoin
+DDInter1904,Urofollitropin,1,urofollitropin,Urofollitropin
+DDInter1930,Vibegron,1,vibegron,Vibegron
+DDInter1944,Von Willebrand Factor Human,1,von willebrand factor human,Von Willebrand Factor Human
+DDInter2,Abaloparatide,2,abaloparatide,Abaloparatide
+DDInter167,Bazedoxifene,2,bazedoxifene,Bazedoxifene
+DDInter194,Beta carotene,2,beta carotene,Beta carotene
+DDInter238,Brinzolamide (ophthalmic),2,brinzolamide,Brinzolamide
+DDInter371,Chondroitin sulfate,2,chondroitin,Chondroitin sulfate
+DDInter420,Coagulation Factor IX Human,2,coagulation factor ix human,Coagulation Factor IX Human
+DDInter446,Cranberry,2,cranberry,Cranberry
+DDInter447,Creatine,2,creatine,Creatine
+DDInter588,Dorzolamide (ophthalmic),2,dorzolamide,Dorzolamide
+DDInter617,Econazole (topical),2,econazole,Econazole
+DDInter729,Ferumoxsil,2,ferumoxsil,Ferumoxsil
+DDInter829,Glucosamine,2,glucosamine,Glucosamine
+DDInter871,Human immunoglobulin G (intramuscular),2,human immunoglobulin g,Human immunoglobulin G
+DDInter874,Human immunoglobulin G (subcutaneous),2,human immunoglobulin g,Human immunoglobulin G
+DDInter880,Hyaluronic acid,2,hyaluronic acid,Hyaluronic acid
+DDInter950,Inulin,2,inulin,Inulin
+DDInter956,Iodine (topical),2,iodine,Iodine
+DDInter1025,Laronidase,2,laronidase,Laronidase
+DDInter1138,Medrysone (ophthalmic),2,medrysone,Medrysone
+DDInter1183,Methyl salicylate (topical),2,methyl salicylate,Methyl salicylate
+DDInter1345,Oprelvekin,2,oprelvekin,Oprelvekin
+DDInter1367,Oxygen,2,oxygen,Oxygen
+DDInter1390,Papaya,2,papaya,Papaya
+DDInter1402,Pegademase,2,pegademase,Pegademase
+DDInter1456,Phenylephrine (otic),2,phenylephrine,Phenylephrine
+DDInter1546,Pyrantel,2,pyrantel,Pyrantel
+DDInter1603,Risdiplam,2,risdiplam,Risdiplam
+DDInter1674,Simethicone,2,simethicone,Simethicone
+DDInter1684,Sodium cellulose phosphate,2,cellulose,Sodium cellulose phosphate
+DDInter1685,Sodium chloride,2,chloride,Sodium chloride
+DDInter1689,Sodium iodide,2,iodide,Sodium iodide
+DDInter1703,Sorbitol,2,sorbitol,Sorbitol
+DDInter1807,Tilmanocept,2,tilmanocept,Tilmanocept
+DDInter102,"Antihemophilic factor, human recombinant",3,"antihemophilic factor, human recombinant","Antihemophilic factor, human recombinant"
+DDInter144,Avelumab,3,avelumab,Avelumab
+DDInter151,Azelaic acid,3,azelaic acid,Azelaic acid
+DDInter430,Coenzyme M,3,coenzyme m,Coenzyme M
+DDInter443,Copper oxodotreotide Cu-64,3,copper oxodotreotide cu-64,Copper oxodotreotide Cu-64
+DDInter455,Cyclopentolate (ophthalmic),3,cyclopentolate,Cyclopentolate
+DDInter467,Dalbavancin,3,dalbavancin,Dalbavancin
+DDInter567,Dinoprostone (topical),3,dinoprostone,Dinoprostone
+DDInter570,Diphenhydramine (topical),3,diphenhydramine,Diphenhydramine
+DDInter589,Dotatate,3,dotatate,Dotatate
+DDInter635,Emicizumab,3,emicizumab,Emicizumab
+DDInter693,Ethiodized oil,3,ethiodized oil,Ethiodized oil
+DDInter780,Fosfomycin,3,fosfomycin,Fosfomycin
+DDInter866,Homatropine (ophthalmic),3,homatropine,Homatropine
+DDInter919,Indium In-111 pentetate,3,indium in-111 pentetate,Indium In-111 pentetate
+DDInter920,Indium In-111 pentetreotide,3,indium in-111 pentetreotide,Indium In-111 pentetreotide
+DDInter955,Iodine,3,iodine,Iodine
+DDInter1210,Miconazole (topical),3,miconazole,Miconazole
+DDInter1317,Novobiocin,3,novobiocin,Novobiocin
+DDInter1503,Pralidoxime,3,pralidoxime,Pralidoxime
+DDInter1591,Rifamycin,3,rifamycin,Rifamycin
+DDInter1885,Tropicamide (ophthalmic),3,tropicamide,Tropicamide
+DDInter34,Agalsidase beta,4,agalsidase beta,Agalsidase beta
+DDInter213,Bismuth subcitrate potassium,4,bismuth subcitrate,Bismuth subcitrate potassium
+DDInter308,Cedazuridine,4,cedazuridine,Cedazuridine
+DDInter353,Chloramphenicol (otic),4,chloramphenicol,Chloramphenicol
+DDInter423,Coal tar (topical),4,coal tar,Coal tar
+DDInter436,Collagenase clostridium histolyticum (topical),4,collagenase clostridium histolyticum,Collagenase clostridium histolyticum
+DDInter530,Dextrothyroxine,4,dextrothyroxine,Dextrothyroxine
+DDInter579,Docusate,4,docusate,Docusate
+DDInter586,Doripenem,4,doripenem,Doripenem
+DDInter599,Doxycycline (topical),4,doxycycline,Doxycycline
+DDInter618,Eculizumab,4,eculizumab,Eculizumab
+DDInter728,Ferumoxides,4,ferumoxides,Ferumoxides
+DDInter1211,Microcrystalline cellulose,4,microcrystalline cellulose,Microcrystalline cellulose
+DDInter1272,Necitumumab,4,necitumumab,Necitumumab
+DDInter1574,Ravulizumab,4,ravulizumab,Ravulizumab
+DDInter1583,Resorcinol (topical),4,resorcinol,Resorcinol
+DDInter1820,Tivozanib,4,tivozanib,Tivozanib
+DDInter17,Acetohydroxamic acid,5,acetohydroxamic acid,Acetohydroxamic acid
+DDInter91,Amrinone,5,amrinone,Amrinone
+DDInter101,Anti-inhibitor coagulant complex,5,anti-inhibitor coagulant complex,Anti-inhibitor coagulant complex
+DDInter186,Benzoyl peroxide (topical),5,benzoyl peroxide,Benzoyl peroxide
+DDInter421,Coagulation factor VIIa Recombinant Human,5,coagulation factor viia recombinant human,Coagulation factor VIIa Recombinant Human
+DDInter442,Copper gluconate,5,copper gluconate,Copper gluconate
+DDInter709,Factor IX Complex (Human),5,factor ix complex,Factor IX Complex
+DDInter723,Ferric carboxymaltose,5,ferric carboxymaltose,Ferric carboxymaltose
+DDInter724,Ferric derisomaltose,5,ferric derisomaltose,Ferric derisomaltose
+DDInter730,Ferumoxytol,5,ferumoxytol,Ferumoxytol
+DDInter830,Glutamic acid,5,glutamic acid,Glutamic acid
+DDInter976,Iron Dextran,5,iron dextran,Iron Dextran
+DDInter1057,Levomefolic acid,5,levomefolic acid,Levomefolic acid
+DDInter1058,Levomefolic acid (calcium),5,levomefolic acid,Levomefolic acid
+DDInter1129,Mebrofenin,5,mebrofenin,Mebrofenin
+DDInter1171,Methionine,5,methionine,Methionine
+DDInter1178,Methoxsalen (topical),5,methoxsalen,Methoxsalen
+DDInter1208,Micafungin,5,micafungin,Micafungin
+DDInter1221,Milrinone,5,milrinone,Milrinone
+DDInter1260,Nalmefene,5,nalmefene,Nalmefene
+DDInter1292,Nifurtimox,5,nifurtimox,Nifurtimox
+DDInter1307,Nitrous oxide,5,nitrous oxide,Nitrous oxide
+DDInter1393,Parathyroid hormone,5,parathyroid hormone,Parathyroid hormone
+DDInter1395,Paritaprevir,5,paritaprevir,Paritaprevir
+DDInter1636,Salmon calcitonin,5,salmon calcitonin,Salmon calcitonin
+DDInter1645,Saw palmetto,5,saw palmetto,Saw palmetto
+DDInter1687,Sodium ferric gluconate complex,5,ferric gluconate complex,Sodium ferric gluconate complex
+DDInter1691,"Sodium phosphate, monobasic",5,", monobasic","Sodium phosphate, monobasic"
+DDInter1784,Tetracycline (topical),5,tetracycline,Tetracycline
+DDInter1877,Trioxsalen,5,trioxsalen,Trioxsalen
+DDInter1914,Valrubicin,5,valrubicin,Valrubicin

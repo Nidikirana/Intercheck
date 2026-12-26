@@ -1,0 +1,101 @@
+brand,source_composition,extracted_ingredients,normalized_names,ddinter_ids,match_types,min_confidence,all_ingredients_mapped
+Augmentin 625 Duo Tablet,Amoxycillin  (500mg) +  Clavulanic Acid (125mg),amoxycillin; clavulanic acid,amoxicillin; clavulanic acid,DDInter83; DDInter394,exact; exact,1.0,true
+Acnesol A Nano Gel,Adapalene (0.1% w/w) + Clindamycin (1% w/w),adapalene; clindamycin,adapalene; clindamycin,DDInter28; DDInter398,exact; exact,1.0,true
+Alivher ES Tablet,Estradiol (1mg) + Sildenafil (25mg),estradiol; sildenafil,estradiol; sildenafil,DDInter679; DDInter1666,exact; exact,1.0,true
+Atrodex-C Eye Drop,Atropine (1% w/v) + Chloramphenicol (0.5% w/v) + Dexamethasone (0.1% w/v),atropine; chloramphenicol; dexamethasone,atropine; chloramphenicol; dexamethasone,DDInter136; DDInter351; DDInter513,exact; exact; exact,1.0,true
+Asmita Tablet,Ethinyl Estradiol (0.03mg) + Drospirenone (3mg),ethinyl estradiol; drospirenone,ethinylestradiol; drospirenone,DDInter692; DDInter604,fuzzy; exact,0.97,true
+Avical 625mg/125IU Tablet,Calcium (625mg) + Vitamin D3 (125IU),calcium; vitamin d3,; vitamin d,DDInter1693; DDInter1942,exact; fuzzy,0.95,true
+Betnovate-GM Cream,Betamethasone (0.1% w/w) + Gentamicin (0.1% w/w) + Miconazole (2% w/w),betamethasone; gentamicin; miconazole,betamethasone; gentamicin; miconazole,DDInter195; DDInter815; DDInter1209,exact; exact; exact,1.0,true
+Candibiotic Plus Ear Drop,Beclometasone (0.025% w/v) + Neomycin (0.5% w/v) + Clotrimazole (1% w/v),beclometasone; neomycin; clotrimazole,beclomethasone; neomycin; clotrimazole,DDInter168; DDInter1277; DDInter416,fuzzy; exact; exact,0.96,true
+Colihenz P 800 Tablet,Citicoline (500mg) + Piracetam (800mg),citicoline; piracetam,citicoline; piracetam,UNMATCHED; UNMATCHED,unmatched_ddinter; unmatched_ddinter,0.0,false
+Deriphyllin Retard 150  Tablet PR,Etofylline (115mg) + Theophylline (35mg),etofylline; theophylline,pentoxifylline; theophylline,DDInter1426; DDInter1791,fuzzy; exact,0.83,true
+Dapsib Gel,Dapsone (5% w/w) + Adapalene (0.1% w/w),dapsone; adapalene,dapsone; adapalene,DDInter475; DDInter28,exact; exact,1.0,true
+Fourderm Cream,Chlorhexidine Gluconate (0.20% w/w) + Clobetasol (0.05% w/w) + Miconazole (2% w/w) + Neomycin (0.5% w/w),chlorhexidine gluconate; clobetasol; miconazole; neomycin,chlorhexidine; clobetasol; miconazole; neomycin,DDInter356; DDInter402; DDInter1209; DDInter1277,fuzzy; exact; exact; exact,0.9,true
+Geriflo-D Tablet SR,Tamsulosin  (0.4mg) +  Dutasteride (0.5mg),tamsulosin; dutasteride,tamsulosin; dutasteride,DDInter1745; DDInter611,exact; exact,1.0,true
+Kofarest-PD Syrup,Ambroxol (15mg/5ml) + Guaifenesin (50mg/5ml) + Terbutaline (1.25mg/5ml),ambroxol; guaifenesin; terbutaline,ambroxol; guaifenesin; terbutaline,UNMATCHED; UNMATCHED; DDInter1769,unmatched_ddinter; unmatched_ddinter; exact,0.0,false
+Losar-A Tablet,Losartan (50mg) + Amlodipine (5mg),losartan; amlodipine,losartan; amlodipine,DDInter1095; DDInter79,exact; exact,1.0,true
+Megacholin Plus Tablet,Citicoline (500mg) + Piracetam (800mg),citicoline; piracetam,citicoline; piracetam,UNMATCHED; UNMATCHED,unmatched_ddinter; unmatched_ddinter,0.0,false
+Metolar TL 50 Tablet,Telmisartan (40mg) + Metoprolol Succinate (47.50mg),telmisartan; metoprolol succinate,telmisartan; metoprolol,DDInter1759; DDInter1200,exact; exact,1.0,true
+Mycurit 4 mg Tablet,Isoniazid (75mg) + Rifampicin (150mg) + Ethambutol (275mg) + Pyrazinamide (400mg),isoniazid; rifampicin; ethambutol; pyrazinamide,isoniazid; rifampin; ethambutol; pyrazinamide,DDInter986; DDInter1590; DDInter689; DDInter1547,exact; exact; exact; exact,1.0,true
+Microspan D 10gm/5gm Infusion,Dextran 40 (10gm) + Dextrose (5gm),dextran 40; dextrose,"dextran; dextrose, unspecified form",DDInter525; DDInter529,fuzzy; fuzzy,0.9,true
+Nor-TZ Tablet,Norfloxacin (400mg) + Tinidazole (600mg),norfloxacin; tinidazole,norfloxacin; tinidazole,DDInter1313; DDInter1811,exact; exact,1.0,true
+Newtel-Beta 25 Tablet PR,Telmisartan (40mg) + Metoprolol Succinate (25mg),telmisartan; metoprolol succinate,telmisartan; metoprolol,DDInter1759; DDInter1200,exact; exact,1.0,true
+Nutrihale Syrup,Coenzyme Q10 (30mg) + Levo-carnitine (500mg),coenzyme q10; levo-carnitine,coenzyme m; levocarnitine,DDInter430; DDInter1052,fuzzy; fuzzy,0.84,true
+Nizonide-O Oral Suspension,Nitazoxanide (100mg) + Ofloxacin (50mg),nitazoxanide; ofloxacin,nitazoxanide; ofloxacin,DDInter1299; DDInter1325,exact; exact,1.0,true
+Ocupol Eye/Ear Drops,Polymyxin B (5000IU/ml) + Chloramphenicol (4mg/ml),polymyxin b; chloramphenicol,polymyxin b; chloramphenicol,DDInter1489; DDInter351,exact; exact,1.0,true
+Ovares -SR Tablet,Dehydroepiandrosterone (Micronized) (75mg) + Folic Acid (4.5mg),dehydroepiandrosterone; folic acid,dehydroepiandrosterone; folic acid,UNMATCHED; DDInter771,unmatched_ddinter; exact,0.0,false
+Orex-LO Gel,Choline Salicylate (8.7% w/w) + Lidocaine (2% w/w),choline salicylate; lidocaine,choline salicylate; lidocaine,DDInter370; DDInter1066,exact; exact,1.0,true
+Piriton CS Syrup,Chlorpheniramine Maleate (4mg/5ml) + Dextromethorphan Hydrobromide (10mg/5ml),chlorpheniramine maleate; dextromethorphan hydrobromide,chlorpheniramine; dextromethorphan,DDInter362; DDInter527,exact; exact,1.0,true
+Powergesic MR Tablet,Chlorzoxazone (500mg) + Diclofenac (50mg) + Paracetamol (325mg),chlorzoxazone; diclofenac; paracetamol,chlorzoxazone; diclofenac; acetaminophen,DDInter366; DDInter537; DDInter14,exact; exact; exact,1.0,true
+Pipzo 1.125 gm Injection,Piperacillin (1000mg) + Tazobactum (125mg),piperacillin; tazobactum,piperacillin; tazobactam,DDInter1474; UNMATCHED,exact; unmatched_ddinter,0.0,false
+Panthor DX Syrup,Dextromethorphan Hydrobromide (10mg/5ml) + Guaifenesin (100mg/5ml) + Phenylephrine (5mg/5ml) + Chlorpheniramine Maleate (4mg/5ml),dextromethorphan hydrobromide; guaifenesin; phenylephrine; chlorpheniramine maleate,dextromethorphan; guaifenesin; phenylephrine; chlorpheniramine,DDInter527; UNMATCHED; DDInter1453; DDInter362,exact; unmatched_ddinter; exact; exact,0.0,false
+Amokav Duo Dry Syrup,Amoxycillin  (400mg/5ml) + Clavulanic Acid (57mg/5ml),amoxycillin; clavulanic acid,amoxicillin; clavulanic acid,DDInter83; DDInter394,exact; exact,1.0,true
+Ash-Derm Cream,Beclometasone (0.025% w/w) + Neomycin (0.5% w/w),beclometasone; neomycin,beclomethasone; neomycin,DDInter168; DDInter1277,fuzzy; exact,0.96,true
+Altiazem 30mg Tablet,Diltiazem (30mg),diltiazem,diltiazem,DDInter561,exact,1.0,true
+ARZADE 450MG/300MG CAPSULE,Rifampicin (450mg) + Isoniazid (300mg),rifampicin; isoniazid,rifampin; isoniazid,DDInter1590; DDInter986,exact; exact,1.0,true
+Akutop D 30mg/40mg Capsule SR,Domperidone (30mg) + Pantoprazole (40mg),domperidone; pantoprazole,iloperidone; pantoprazole,DDInter907; DDInter1388,fuzzy; exact,0.82,true
+Acoticyt 150mg Injection,Carboplatin (150mg),carboplatin,carboplatin,DDInter298,exact,1.0,true
+Azitime-DT Tablet,Azithromycin (100mg),azithromycin,azithromycin,DDInter157,exact,1.0,true
+Anucef O 200mg Tablet,Cefpodoxime Proxetil (200mg),cefpodoxime proxetil,cefpodoxime,DDInter326,exact,1.0,true
+Bitflox-OZ Tablet,Ofloxacin (200mg) + Ornidazole (500mg),ofloxacin; ornidazole,ofloxacin; tinidazole,DDInter1325; DDInter1811,exact; fuzzy,0.8,true
+Bestoloos Oral Solution,Lactulose (10gm),lactulose,lactulose,DDInter1018,exact,1.0,true
+Bacticef 750mg Tablet,Cefuroxime (750mg),cefuroxime,cefuroxime,DDInter335,exact,1.0,true
+Celor Plus 0.5 mg/10 mg Tablet,Clonazepam (0.5mg) + Escitalopram Oxalate (10mg),clonazepam; escitalopram oxalate,clonazepam; escitalopram,DDInter411; DDInter672,exact; exact,1.0,true
+Cefaxet 200mg Tablet,Cefixime (200mg),cefixime,cefixime,DDInter319,exact,1.0,true
+Canzika 150mg Tablet,Fluconazole (150mg),fluconazole,fluconazole,DDInter743,exact,1.0,true
+Cyrox 200 Tablet DT,Cefpodoxime Proxetil (200mg),cefpodoxime proxetil,cefpodoxime,DDInter326,exact,1.0,true
+Cofpyl-AM Syrup,Ambroxol (15mg/5ml) + Guaifenesin (50mg/5ml),ambroxol; guaifenesin,ambroxol; guaifenesin,UNMATCHED; UNMATCHED,unmatched_ddinter; unmatched_ddinter,0.0,false
+Copris-G Expectorant,Ambroxol (15mg) + Guaifenesin (50mg),ambroxol; guaifenesin,ambroxol; guaifenesin,UNMATCHED; UNMATCHED,unmatched_ddinter; unmatched_ddinter,0.0,false
+Colisig 1 Injection,Colistin Sulphate (1Million IU),colistin sulphate,colistimethate,DDInter434,fuzzy,0.84,true
+Cadnadin 120mg Tablet,Fexofenadine (120mg),fexofenadine,fexofenadine,DDInter732,exact,1.0,true
+Dutadon Tablet,Dutasteride (0.5mg),dutasteride,dutasteride,DDInter611,exact,1.0,true
+Diclot Plus MR Tablet,Chlorzoxazone (250mg) + Diclofenac (50mg),chlorzoxazone; diclofenac,chlorzoxazone; diclofenac,DDInter366; DDInter537,exact; exact,1.0,true
+Diknimol-MR Tablet,Chlorzoxazone (250mg) + Diclofenac (50mg),chlorzoxazone; diclofenac,chlorzoxazone; diclofenac,DDInter366; DDInter537,exact; exact,1.0,true
+Dropact Injection,Drotaverine (40mg),drotaverine,drotaverine,UNMATCHED,unmatched_ddinter,0.0,false
+Diclex 75mg Injection,Diclofenac (75mg),diclofenac,diclofenac,DDInter537,exact,1.0,true
+Epilep 300mg Tablet ER,Phenytoin (300mg),phenytoin,phenytoin,DDInter1460,exact,1.0,true
+Enoxijet 40 Injection,Enoxaparin (40mg),enoxaparin,enoxaparin,DDInter645,exact,1.0,true
+Elopin-AT 5mg/50mg Tablet,Amlodipine (5mg) + Atenolol (50mg),amlodipine; atenolol,amlodipine; atenolol,DDInter79; DDInter130,exact; exact,1.0,true
+Enidase 250mg Tablet,Cefuroxime (250mg),cefuroxime,cefuroxime,DDInter335,exact,1.0,true
+Feeximm-LB 200 Tablet,Cefixime (200mg) + Lactobacillus (60Million spores),cefixime; lactobacillus,cefixime; lactobacillus acidophilus,DDInter319; DDInter1017,exact; fuzzy,0.9,true
+Flohep 20mg Injection,Enoxaparin (20mg),enoxaparin,enoxaparin,DDInter645,exact,1.0,true
+Flogard O Infusion,Ofloxacin (200mg) + Ornidazole (500mg),ofloxacin; ornidazole,ofloxacin; tinidazole,DDInter1325; DDInter1811,exact; fuzzy,0.8,true
+Gabagrand-NT Tablet,Gabapentin (400mg) + Nortriptyline (10mg),gabapentin; nortriptyline,gabapentin; nortriptyline,DDInter791; DDInter1316,exact; exact,1.0,true
+Gluconorm-PG-L1 Tablet SR,Glimepiride (1mg) + Metformin (500mg),glimepiride; metformin,glimepiride; metformin,DDInter825; DDInter1164,exact; exact,1.0,true
+Glyact-G1 Tablet SR,Glimepiride (1mg) + Metformin (500mg),glimepiride; metformin,glimepiride; metformin,DDInter825; DDInter1164,exact; exact,1.0,true
+Hibe Vaccine Combipack (Each 0.5ml),Haemophilus Type B Conjugate Vaccine (NA),haemophilus type b conjugate vaccine,amphotericin b,DDInter85,fuzzy,0.85,true
+Istavel 25mg Tablet,Sitagliptin (25mg),sitagliptin,sitagliptin,DDInter1679,exact,1.0,true
+Infanim 100mg Tablet,Nimesulide (100mg),nimesulide,nimesulide,UNMATCHED,unmatched_ddinter,0.0,false
+Jubivilda Tablet SR,Vildagliptin (100mg),vildagliptin,vildagliptin,UNMATCHED,unmatched_ddinter,0.0,false
+Karpanta D 30mg/40mg Tablet SR,Domperidone (30mg) + Pantoprazole (40mg),domperidone; pantoprazole,iloperidone; pantoprazole,DDInter907; DDInter1388,fuzzy; exact,0.82,true
+Kacelo R 200mg/20mg Capsule SR,Aceclofenac (200mg) + Rabeprazole (20mg),aceclofenac; rabeprazole,aceclofenac; rabeprazole,UNMATCHED; DDInter1559,unmatched_ddinter; exact,0.0,false
+Lirro 5mg Tablet,Desloratadine (5mg),desloratadine,desloratadine,DDInter506,exact,1.0,true
+Levocon 250mg Infusion,Levofloxacin (250mg),levofloxacin,levofloxacin,DDInter1055,exact,1.0,true
+Lipisafe 80mg Tablet,Atorvastatin (80mg),atorvastatin,atorvastatin,DDInter133,exact,1.0,true
+Levohold 5mg Tablet,Levocetirizine (5mg),levocetirizine,levocetirizine,DDInter1053,exact,1.0,true
+Moxocard 0.2 Tablet,Moxonidine (0.2mg),moxonidine,iodine,DDInter955,fuzzy,0.82,true
+Mupitoz Cream,Mupirocin (4% w/w),mupirocin,mupirocin,DDInter1249,exact,1.0,true
+Myplat Tablet,Mycophenolate sodium (360mg),mycophenolate sodium,mycophenolate mofetil,DDInter1251,fuzzy,0.9,true
+Mindwave 100 Tablet,Fluvoxamine (100mg),fluvoxamine,fluvoxamine,DDInter770,exact,1.0,true
+Micalod 500mg Injection,Amikacin (500mg),amikacin,amikacin,DDInter66,exact,1.0,true
+Makzine 5mg Tablet,Levocetirizine (5mg),levocetirizine,levocetirizine,DDInter1053,exact,1.0,true
+Nexiflow D 0.4mg/0.5mg Tablet MR,Tamsulosin  (0.4mg) + Dutasteride (0.5mg),tamsulosin; dutasteride,tamsulosin; dutasteride,DDInter1745; DDInter611,exact; exact,1.0,true
+Nixitral 400mg Capsule,Itraconazole (400mg),itraconazole,itraconazole,DDInter995,exact,1.0,true
+Nimcare PS 100mg/325mg/10mg Tablet,Nimesulide (100mg) + Paracetamol (325mg),nimesulide; paracetamol,nimesulide; acetaminophen,UNMATCHED; DDInter14,unmatched_ddinter; exact,0.0,false
+Oratil CV 250mg/125mg Tablet,Cefuroxime (250mg) + Clavulanic Acid (125mg),cefuroxime; clavulanic acid,cefuroxime; clavulanic acid,DDInter335; DDInter394,exact; exact,1.0,true
+Ortisol 500 Tablet,Cefuroxime (500mg),cefuroxime,cefuroxime,DDInter335,exact,1.0,true
+Octace 200mg Tablet SR,Aceclofenac (200mg),aceclofenac,aceclofenac,UNMATCHED,unmatched_ddinter,0.0,false
+Owedip 0.3mg Tablet,Voglibose (0.3mg),voglibose,voglibose,UNMATCHED,unmatched_ddinter,0.0,false
+Pantin 40mg Tablet,Pantoprazole (40mg),pantoprazole,pantoprazole,DDInter1388,exact,1.0,true
+Pipratoz 4.5gm Injection,Piperacillin (4gm) + Tazobactum (500mg),piperacillin; tazobactum,piperacillin; tazobactam,DDInter1474; UNMATCHED,exact; unmatched_ddinter,0.0,false
+Panvon 40mg Tablet,Pantoprazole (40mg),pantoprazole,pantoprazole,DDInter1388,exact,1.0,true
+Quel 200mg Tablet,Quetiapine (200mg),quetiapine,quetiapine,DDInter1553,exact,1.0,true
+Raymont-LC 5mg/10mg Tablet,Levocetirizine (5mg) + Montelukast (10mg),levocetirizine; montelukast,levocetirizine; montelukast,DDInter1053; DDInter1242,exact; exact,1.0,true
+Ricnac DV 80mg/100mg Tablet,Drotaverine (80mg) + Aceclofenac (100mg),drotaverine; aceclofenac,drotaverine; aceclofenac,UNMATCHED; UNMATCHED,unmatched_ddinter; unmatched_ddinter,0.0,false
+Rifagrip 400 Tablet,Rifaximin (400mg),rifaximin,rifaximin,DDInter1593,exact,1.0,true
+Reticox 90mg Tablet,Etoricoxib (90mg),etoricoxib,etoricoxib,UNMATCHED,unmatched_ddinter,0.0,false
+Ricobix 120mg Tablet,Etoricoxib (120mg),etoricoxib,etoricoxib,UNMATCHED,unmatched_ddinter,0.0,false
+Spasm Relieve 20mg/500mg Tablet,Dicyclomine (20mg) + Paracetamol (500mg),dicyclomine; paracetamol,dicyclomine; acetaminophen,DDInter543; DDInter14,exact; exact,1.0,true
+StayHappi Silodosin 4mg Tablet,Silodosin (4mg),silodosin,silodosin,DDInter1667,exact,1.0,true
+Sethep 300mg Tablet,Ursodeoxycholic Acid (300mg),ursodeoxycholic acid,ursodeoxycholic acid,DDInter1906,exact,1.0,true
+Sen Kuff 5mg/2mg/10mg Tablet,Phenylephrine (5mg) + Chlorpheniramine Maleate (2mg),phenylephrine; chlorpheniramine maleate,phenylephrine; chlorpheniramine,DDInter1453; DDInter362,exact; exact,1.0,true

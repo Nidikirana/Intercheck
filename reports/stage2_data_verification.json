@@ -1,0 +1,127 @@
+{
+  "stage": "Stage 2 - Verify Processed Data",
+  "all_expected_counts_match": true,
+  "schemas": {
+    "ddinter_pairs": [
+      "pair_key",
+      "DDInterID_A",
+      "Drug_A",
+      "DDInterID_B",
+      "Drug_B",
+      "Level",
+      "source_files"
+    ],
+    "ddinter_drugs": [
+      "drug_id",
+      "name",
+      "n_partners",
+      "name_norm",
+      "lookup_name"
+    ],
+    "indian_ingredients": [
+      "ingredient",
+      "n_products"
+    ],
+    "ingredient_match": [
+      "ingredient",
+      "n_products",
+      "ingredient_norm",
+      "ddinter_id"
+    ]
+  },
+  "checks": {
+    "ddinter_pairs_count": {
+      "actual": 160235,
+      "expected": 160235,
+      "matches": true
+    },
+    "ddinter_unique_pair_keys": {
+      "actual": 160235,
+      "expected": 160235,
+      "matches": true
+    },
+    "ddinter_drugs_count": {
+      "actual": 1939,
+      "expected": 1939,
+      "matches": true
+    },
+    "ddinter_unique_drug_ids": {
+      "actual": 1939,
+      "expected": 1939,
+      "matches": true
+    },
+    "severity_counts": {
+      "actual": {
+        "Moderate": 96675,
+        "Major": 26914,
+        "Minor": 6833,
+        "Unknown": 29813
+      },
+      "expected": {
+        "Major": 26914,
+        "Moderate": 96675,
+        "Minor": 6833,
+        "Unknown": 29813
+      },
+      "matches": true
+    },
+    "indian_ingredients_count": {
+      "actual": 1721,
+      "expected": 1721,
+      "matches": true
+    },
+    "indian_ingredients_matched_count": {
+      "actual": 952,
+      "expected": 952,
+      "matches": true
+    }
+  },
+  "indian_mention_coverage": {
+    "matched_mentions": 272075,
+    "total_mentions": 367010,
+    "coverage_pct": 74.13
+  },
+  "pubchem_ddinter": {
+    "path": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\data\\processed\\pubchem_ddinter.csv",
+    "columns": [
+      "name",
+      "status",
+      "cid",
+      "smiles"
+    ],
+    "missing_columns": [],
+    "total_rows": 1806,
+    "status_counts": {
+      "ok": 1532,
+      "not_found": 272,
+      "failed": 2
+    },
+    "ok_count": 1532,
+    "not_found_count": 272,
+    "other_status_count": 2,
+    "ok_pct": 84.83,
+    "non_empty_smiles": 1532,
+    "ok_with_smiles": 1532
+  },
+  "pubchem_indian": {
+    "path": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\data\\processed\\pubchem_indian.csv",
+    "columns": [
+      "name",
+      "status",
+      "cid",
+      "smiles"
+    ],
+    "missing_columns": [],
+    "total_rows": 1721,
+    "status_counts": {
+      "ok": 1419,
+      "not_found": 302
+    },
+    "ok_count": 1419,
+    "not_found_count": 302,
+    "other_status_count": 0,
+    "ok_pct": 82.45,
+    "non_empty_smiles": 1419,
+    "ok_with_smiles": 1419
+  }
+}

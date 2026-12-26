@@ -1,0 +1,122 @@
+INTERCHECK FRONTEND SCREENSHOT DESCRIPTIONS (SEPARATE REFERENCE FOR PPT SLIDES & REPORT)
+Covers all 6 uploaded UI screenshots in exact upload order, including visible elements, verified wording, and suggested presentation slide captions.
+
+================================================================================
+IMAGE 1 (media_1796141739939_0e87f1df.jpg)
+================================================================================
+Screen / Section Shown:
+Check medicines page — Step 3: Interaction check results (Recorded interaction view and collapsed rough-guess drawer), tested on Augmentin 625 Duo Tablet + Warfarin.
+
+Visible Elements:
+- Header bar for "3. Interaction check results" showing "2 combinations checked" and a "Print / save as PDF" button on the top right.
+- "In plain words" summary box in soft teal:
+  "We found 1 combination with a recorded interaction. It is worth asking your pharmacist about them. 1 combination is not in our database."
+- "Recorded interactions" card for "Amoxicillin + Warfarin":
+  - Amber severity badge on the top right with a warning triangle icon and text "Moderate".
+  - Verified DDInter severity explanation: "DDInter says this interaction may make a patient's condition worse and/or mean the treatment needs to change. Ask your doctor or pharmacist whether it matters for you."
+  - Recorded-interaction safety line: "A recorded interaction means these medicines may affect each other. Do not stop or change any medicine on your own."
+  - Attribution line: "Ratings are from DDInter, assigned by a team of hospital pharmacists. The authors note these severity definitions may not suit every situation worldwide."
+  - Collapsed "Technical details (for reviewers)" toggle at the bottom of the card.
+- Below the recorded card: collapsed dashed-border card titled "Computer estimates (rough guesses)" showing "1 combination not in our database".
+
+Suggested Slide Caption:
+Result view for Augmentin 625 Duo Tablet + Warfarin: recorded DDInter severity (Moderate) with plain-language pharmacist-sourced wording, print/PDF export, and separate handling of unrecorded pairs.
+
+================================================================================
+IMAGE 2 (media_1796141739917_8e7460bb.png)
+================================================================================
+Screen / Section Shown:
+Check medicines page — Expanded "Computer estimates (rough guesses)" drawer for an unrecorded pair (Clavulanic Acid + Warfarin).
+
+Visible Elements:
+- Expanded "Computer estimates (rough guesses)" container showing "1 combination not in our database".
+- Dashed purple card for "Clavulanic Acid + Warfarin" labeled "Not in our database".
+- Plain-language rough-guess paragraph:
+  "We have no recorded information about this pair. A computer model made a rough guess: about 14 in 100 that it would be a Major interaction. This is only a guess based on patterns in other medicines, and it works less well for newer medicines. It does not mean this combination is fine."
+- "Rough guess" visual 10-dot scale ranging from "Lower" to "Higher", with the first dot filled in purple and "About 14 in 100" shown on the right.
+- Collapsed "Technical details (for reviewers)" toggle at the bottom of the card, keeping raw automated model notes hidden by default.
+
+Suggested Slide Caption:
+Handling unrecorded pairs: Clavulanic Acid + Warfarin is absent from DDInter v1, so InterCheck separates it from verified records, displays a calibrated rough guess (about 14 in 100) on a 10-dot scale, and states that missing records never mean a combination is fine.
+
+================================================================================
+IMAGE 3 (media_1796141739918_ee4c49df.png)
+================================================================================
+Screen / Section Shown:
+How well it works (Evidence) page — Top section ("Read this first" box and S0/S1/S2 model comparison bar chart).
+
+Visible Elements:
+- "Read this first" summary card with three plain bullets:
+  - "This page shows how well the computer estimate did on tests."
+  - "Higher bars are better. Pure guessing scores about 0.20 on the serious-pair score."
+  - "The model works well for known medicines and much less well for new ones."
+- "How well the computer estimate works on known vs. new medicines" bar chart section:
+  - Interactive metric toggle tabs: "Finding serious pairs (AUPRC)" (active in teal), "Overall ranking ability (AUROC)", and "Share of serious pairs caught (Recall)".
+  - Legend showing three split regimes: "Both medicines known" (teal), "One medicine new" (purple), and "Both medicines new" (amber).
+  - Grouped bars across 8 models: Majority, Drug-popularity, Logistic Regression, Random Forest, LightGBM, XGBoost, MLP, and Proposed (LGBM+MLP).
+  - Horizontal dashed reference line at 0.20 ("Just guessing (about 0.20)"), showing Drug-popularity collapsing to the guessing line on "Both medicines new" while tree/MLP models remain above chance.
+
+Suggested Slide Caption:
+Cold-start evaluation across S0 (both known), S1 (one new), and S2 (both new): Proposed (LGBM+MLP) outperforms the Drug-popularity baseline, especially when both medicines are unseen (0.341 vs 0.197 AUPRC).
+
+================================================================================
+IMAGE 4 (media_1796141739981_8080b6ab.jpg)
+================================================================================
+Screen / Section Shown:
+How well it works (Evidence) page — Bottom section (Reliability/Calibration chart, Risk-Coverage abstention chart, collapsed Technical details, and global footer).
+
+Visible Elements:
+- Left chart ("How close computer guesses are to real results"):
+  - Line chart across predicted probability bins (5% to 95%) comparing "Ideal match" (dashed diagonal), "Before adjustment" (amber line), and "After adjustment" (teal line).
+  - Caption displaying real test calibration errors: "Average error before adjustment: 0.02786. Average error after adjustment: 0.0359. Calibration did not improve the average error on this test."
+- Right chart ("Saying 'Unknown' when unsure"):
+  - Risk-coverage line chart from 10% to 100% coverage for "Both medicines known" (teal), "One medicine new" (purple), and "Both medicines new" (amber), with sub-caption "S0 Both medicines known - S1 One medicine new - S2 Both medicines new".
+  - Horizontal dashed reference line at 80% labeled "Always answering 'not serious' gets about 80%", plus a plain caption explaining why an "always not serious" rule gets ~80% accuracy.
+- Collapsed "Technical details (for reviewers)" bar below the charts.
+- Global bottom footer visible on every page: "Information only, not medical advice. If a medicine pair is not listed here, that does not mean it is fine. It means we have no information. Please show your medicine list to a doctor or pharmacist."
+
+Suggested Slide Caption:
+Calibration honesty and uncertainty abstention: reliability plot transparently reports when isotonic adjustment did not improve test ECE, while the risk-coverage curve shows accuracy rising when uncertain predictions abstain as Unknown.
+
+================================================================================
+IMAGE 5 (media_1796141739976_ba7ffdd7.jpg)
+================================================================================
+Screen / Section Shown:
+How well it works (Evidence) page — Expanded "Technical details (for reviewers)" panel.
+
+Visible Elements:
+- Evaluation metadata header:
+  - "Evaluation mode: smiles_char_ngram_v1_rdkit_blocked"
+  - Transparent Windows limitation note: "RDKit Morgan 2048-bit fingerprints, RDKit descriptors, and the >0.85 Tanimoto near-duplicate filter are blocked on Windows by Application Control. Models were trained on symmetric PubChem SMILES character n-gram + syntax features (without near-duplicate filter)."
+  - "Probability adjustment (Isotonic regression): ECE 0.0279 -> 0.0359"
+- "S0-to-S2 Score Summary (3-Seed Mean)" table listing all 8 models with columns S0 AUPRC, S1 AUPRC, S2 AUPRC, S0->S2 AUPRC Gap, S0 AUROC, and S2 AUROC:
+  - Majority baseline: 0.201 / 0.201 / 0.197 AUPRC (gap -0.004), 0.500 / 0.500 AUROC
+  - Drug-popularity baseline: 0.732 / 0.515 / 0.197 AUPRC (gap -0.534), 0.900 / 0.500 AUROC
+  - Logistic Regression: 0.495 / 0.368 / 0.275 AUPRC (gap -0.220), 0.777 / 0.607 AUROC
+  - Random Forest: 0.774 / 0.576 / 0.336 AUPRC (gap -0.438), 0.920 / 0.686 AUROC
+  - LightGBM: 0.836 / 0.597 / 0.340 AUPRC (gap -0.495), 0.945 / 0.687 AUROC
+  - XGBoost: 0.785 / 0.566 / 0.328 AUPRC (gap -0.457), 0.926 / 0.681 AUROC
+  - MLP: 0.768 / 0.502 / 0.288 AUPRC (gap -0.480), 0.917 / 0.627 AUROC
+  - Proposed (LightGBM + MLP): 0.843 / 0.599 / 0.341 AUPRC (gap -0.502), 0.948 / 0.685 AUROC
+
+Suggested Slide Caption:
+Reviewer-facing quantitative table (3-seed mean): documents the exact S0-to-S2 generalization gap across all 8 models and transparently records the SMILES-feature evaluation mode.
+
+================================================================================
+IMAGE 6 (media_1796141739927_1d3a1c2f.png)
+================================================================================
+Screen / Section Shown:
+Check medicines home page — Header, Step 1 (Enter medicines), and Step 2 (Confirm active ingredients) populated with Augmentin 625 Duo Tablet and Warfarin.
+
+Visible Elements:
+- Sticky top navigation header: "IC" teal badge, "InterCheck" title ("Medicine Interaction Checker for Indian Brands"), three page tabs ("Check medicines" active, "How well it works", "About"), and light/dark theme toggle on the right.
+- "1. Enter medicines" card:
+  - Autocomplete search input ("Type brand or generic name (e.g., Augmentin, Azithral, Warfarin)...") paired with "+ Add" button, searching 253k+ Indian brand products and generic names.
+  - Four "Quick examples" preset pills ("Augmentin 625 Duo + Warfarin", "Azithral 500 + Erythromycin", "Zerodol-P + Warfarin", "Ibuprofen + Acetylsalicylic acid").
+  - Selected medicine chips with remove buttons ("Augmentin 625 Duo Tablet x", "Warfarin x").
+- "2. Confirm active ingredients" card:
+  - Displays resolved ingredients per medicine with match confidence badges: Augmentin 625 Duo Tablet -> "amoxicillin 100% DDInter" (normalized from amoxycillin) and "clavulanic acid 100% DDInter"; Warfarin -> "warfarin 100% DDInter".
+  - Includes per-ingredient remove buttons, "Add/override ingredient..." manual edit inputs, and the primary "Check interactions" button.
+
+Suggested Slide Caption:
+Indian brand-name input and human-in-the-loop ingredient confirmation: Augmentin 625 Duo Tablet automatically resolves to amoxicillin + clavulanic acid with 100% DDInter match tags before running interaction checks.

@@ -1,0 +1,161 @@
+{
+  "stage": "Stage 1 - Setup & Dependency Verification",
+  "python_executable": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Scripts\\python.exe",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "config_path": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\config.yaml",
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "results": [
+    {
+      "package": "pandas",
+      "import_name": "pandas",
+      "required": true,
+      "status": "import_error",
+      "version": null,
+      "module_file": null,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\importlib\\__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 1360, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1331, in _find_and_load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 935, in _load_unlocked\n  File \"<frozen importlib._bootstrap_external>\", line 999, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\pandas\\__init__.py\", line 56, in <module>\n    import pandas.core.config_init  # pyright: ignore[reportUnusedImport] # noqa: F401\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\pandas\\core\\config_init.py\", line 31, in <module>\n    from pandas.errors import Pandas4Warning\n  File \"C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\pandas\\errors\\__init__.py\", line 12, in <module>\n    from pandas._libs.tslibs import (\n  File \"C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\pandas\\_libs\\__init__.py\", line 18, in <module>\n    from pandas._libs.interval import Interval\n  File \"pandas/_libs/interval.pyx\", line 1, in init pandas._libs.interval\n  File \"pandas/_libs/hashtable.pyx\", line 1, in init pandas._libs.hashtable\n  File \"pandas/_libs/missing.pyx\", line 1, in init pandas._libs.missing\n  File \"C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\pandas\\_libs\\tslibs\\__init__.py\", line 41, in <module>\n    from pandas._libs.tslibs import dtypes\n  File \"pandas/_libs/tslibs/dtypes.pyx\", line 1, in init pandas._libs.tslibs.dtypes\nImportError: DLL load failed while importing np_datetime: An Application Control policy has blocked this file."
+    },
+    {
+      "package": "numpy",
+      "import_name": "numpy",
+      "required": true,
+      "status": "ok",
+      "version": "2.5.5",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\numpy\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "scikit-learn",
+      "import_name": "sklearn",
+      "required": true,
+      "status": "ok",
+      "version": "1.9.1",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\sklearn\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "xgboost",
+      "import_name": "xgboost",
+      "required": true,
+      "status": "ok",
+      "version": "3.4.1",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\xgboost\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "lightgbm",
+      "import_name": "lightgbm",
+      "required": true,
+      "status": "ok",
+      "version": "4.7.0",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\lightgbm\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "rdkit",
+      "import_name": "rdkit",
+      "required": true,
+      "status": "import_error",
+      "version": null,
+      "module_file": null,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\importlib\\__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 1360, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1331, in _find_and_load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 935, in _load_unlocked\n  File \"<frozen importlib._bootstrap_external>\", line 999, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed\n  File \"C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\rdkit\\__init__.py\", line 39, in <module>\n    from . import rdBase\nImportError: DLL load failed while importing rdBase: An Application Control policy has blocked this file."
+    },
+    {
+      "package": "requests",
+      "import_name": "requests",
+      "required": true,
+      "status": "ok",
+      "version": "2.34.2",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\requests\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "rapidfuzz",
+      "import_name": "rapidfuzz",
+      "required": true,
+      "status": "ok",
+      "version": "3.14.6",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\rapidfuzz\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "shap",
+      "import_name": "shap",
+      "required": true,
+      "status": "ok",
+      "version": "0.54.1",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\shap\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "matplotlib",
+      "import_name": "matplotlib",
+      "required": true,
+      "status": "ok",
+      "version": "3.11.2",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\matplotlib\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "fastapi",
+      "import_name": "fastapi",
+      "required": true,
+      "status": "ok",
+      "version": "0.165.0",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\fastapi\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "uvicorn",
+      "import_name": "uvicorn",
+      "required": true,
+      "status": "ok",
+      "version": "0.55.0",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\uvicorn\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "pydantic",
+      "import_name": "pydantic",
+      "required": true,
+      "status": "ok",
+      "version": "2.14.4",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\pydantic\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "pyyaml",
+      "import_name": "yaml",
+      "required": true,
+      "status": "ok",
+      "version": "6.0.4",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\yaml\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "pytest",
+      "import_name": "pytest",
+      "required": true,
+      "status": "ok",
+      "version": "9.2.0",
+      "module_file": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\.venv312\\Lib\\site-packages\\pytest\\__init__.py",
+      "error": null
+    },
+    {
+      "package": "streamlit",
+      "import_name": "streamlit",
+      "required": false,
+      "status": "not_installed",
+      "version": null,
+      "module_file": null,
+      "error": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"C:\\Users\\LENOVO\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\importlib\\__init__.py\", line 90, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen importlib._bootstrap>\", line 1387, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 1360, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1324, in _find_and_load_unlocked\nModuleNotFoundError: No module named 'streamlit'"
+    }
+  ],
+  "required_failures": [
+    "pandas",
+    "rdkit"
+  ]
+}

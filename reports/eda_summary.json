@@ -1,0 +1,2266 @@
+{
+  "stage": "Stage 3 - EDA",
+  "seeds": [
+    42,
+    123,
+    2024
+  ],
+  "partners": {
+    "stats": {
+      "n_drugs": 1939,
+      "sum_degrees": 320470,
+      "min": 1,
+      "p10": 8.0,
+      "p25": 43.0,
+      "median": 125.0,
+      "mean": 165.28,
+      "std": 158.72,
+      "p75": 237.0,
+      "p90": 374.20000000000005,
+      "p95": 476.49999999999955,
+      "p99": 690.3399999999992,
+      "max": 910,
+      "top_10pct_drugs_count": 194,
+      "top_10pct_degree_share_pct": 31.63
+    },
+    "buckets": [
+      {
+        "partner_bucket": "1",
+        "n_drugs": 61,
+        "pct_drugs": 3.15
+      },
+      {
+        "partner_bucket": "2-5",
+        "n_drugs": 103,
+        "pct_drugs": 5.31
+      },
+      {
+        "partner_bucket": "6-10",
+        "n_drugs": 53,
+        "pct_drugs": 2.73
+      },
+      {
+        "partner_bucket": "11-20",
+        "n_drugs": 98,
+        "pct_drugs": 5.05
+      },
+      {
+        "partner_bucket": "21-50",
+        "n_drugs": 239,
+        "pct_drugs": 12.33
+      },
+      {
+        "partner_bucket": "51-100",
+        "n_drugs": 311,
+        "pct_drugs": 16.04
+      },
+      {
+        "partner_bucket": "101-300",
+        "n_drugs": 739,
+        "pct_drugs": 38.11
+      },
+      {
+        "partner_bucket": ">300",
+        "n_drugs": 335,
+        "pct_drugs": 17.28
+      }
+    ],
+    "few_partner_thresholds": {
+      "eq_1": 61,
+      "le_2": 94,
+      "le_5": 164,
+      "le_10": 217,
+      "le_20": 315,
+      "gt_20": 1624
+    },
+    "low_degree_drugs": [
+      {
+        "drug_id": "DDInter26",
+        "name": "Acyclovir (topical)",
+        "n_partners": 1,
+        "name_norm": "acyclovir",
+        "lookup_name": "Acyclovir"
+      },
+      {
+        "drug_id": "DDInter97",
+        "name": "Anidulafungin",
+        "n_partners": 1,
+        "name_norm": "anidulafungin",
+        "lookup_name": "Anidulafungin"
+      },
+      {
+        "drug_id": "DDInter152",
+        "name": "Azelaic acid (topical)",
+        "n_partners": 1,
+        "name_norm": "azelaic acid",
+        "lookup_name": "Azelaic acid"
+      },
+      {
+        "drug_id": "DDInter155",
+        "name": "Azelastine (ophthalmic)",
+        "n_partners": 1,
+        "name_norm": "azelastine",
+        "lookup_name": "Azelastine"
+      },
+      {
+        "drug_id": "DDInter169",
+        "name": "Beclomethasone dipropionate (nasal)",
+        "n_partners": 1,
+        "name_norm": "beclomethasone",
+        "lookup_name": "Beclomethasone dipropionate"
+      },
+      {
+        "drug_id": "DDInter180",
+        "name": "Benzalkonium (topical)",
+        "n_partners": 1,
+        "name_norm": "benzalkonium",
+        "lookup_name": "Benzalkonium"
+      },
+      {
+        "drug_id": "DDInter185",
+        "name": "Benzonatate",
+        "n_partners": 1,
+        "name_norm": "benzonatate",
+        "lookup_name": "Benzonatate"
+      },
+      {
+        "drug_id": "DDInter227",
+        "name": "Bremelanotide",
+        "n_partners": 1,
+        "name_norm": "bremelanotide",
+        "lookup_name": "Bremelanotide"
+      },
+      {
+        "drug_id": "DDInter345",
+        "name": "Cetylpyridinium (topical)",
+        "n_partners": 1,
+        "name_norm": "cetylpyridinium",
+        "lookup_name": "Cetylpyridinium"
+      },
+      {
+        "drug_id": "DDInter372",
+        "name": "Chorionic Gonadotropin (Human)",
+        "n_partners": 1,
+        "name_norm": "chorionic gonadotropin",
+        "lookup_name": "Chorionic Gonadotropin"
+      },
+      {
+        "drug_id": "DDInter391",
+        "name": "Citrus bioflavonoids",
+        "n_partners": 1,
+        "name_norm": "citrus bioflavonoids",
+        "lookup_name": "Citrus bioflavonoids"
+      },
+      {
+        "drug_id": "DDInter400",
+        "name": "Clioquinol (topical)",
+        "n_partners": 1,
+        "name_norm": "clioquinol",
+        "lookup_name": "Clioquinol"
+      },
+      {
+        "drug_id": "DDInter409",
+        "name": "Clomifene",
+        "n_partners": 1,
+        "name_norm": "clomifene",
+        "lookup_name": "Clomifene"
+      },
+      {
+        "drug_id": "DDInter483",
+        "name": "Dasabuvir",
+        "n_partners": 1,
+        "name_norm": "dasabuvir",
+        "lookup_name": "Dasabuvir"
+      },
+      {
+        "drug_id": "DDInter494",
+        "name": "Dehydrocholic acid",
+        "n_partners": 1,
+        "name_norm": "dehydrocholic acid",
+        "lookup_name": "Dehydrocholic acid"
+      },
+      {
+        "drug_id": "DDInter529",
+        "name": "Dextrose, unspecified form",
+        "n_partners": 1,
+        "name_norm": "dextrose, unspecified form",
+        "lookup_name": "Dextrose, unspecified form"
+      },
+      {
+        "drug_id": "DDInter552",
+        "name": "Difluprednate (ophthalmic)",
+        "n_partners": 1,
+        "name_norm": "difluprednate",
+        "lookup_name": "Difluprednate"
+      },
+      {
+        "drug_id": "DDInter587",
+        "name": "Dornase alfa",
+        "n_partners": 1,
+        "name_norm": "dornase alfa",
+        "lookup_name": "Dornase alfa"
+      },
+      {
+        "drug_id": "DDInter643",
+        "name": "Enfuvirtide",
+        "n_partners": 1,
+        "name_norm": "enfuvirtide",
+        "lookup_name": "Enfuvirtide"
+      },
+      {
+        "drug_id": "DDInter663",
+        "name": "Ergoloid mesylate",
+        "n_partners": 1,
+        "name_norm": "ergoloid",
+        "lookup_name": "Ergoloid mesylate"
+      },
+      {
+        "drug_id": "DDInter710",
+        "name": "Factor XIII (human)",
+        "n_partners": 1,
+        "name_norm": "factor xiii",
+        "lookup_name": "Factor XIII"
+      },
+      {
+        "drug_id": "DDInter733",
+        "name": "Fibrinogen human",
+        "n_partners": 1,
+        "name_norm": "fibrinogen human",
+        "lookup_name": "Fibrinogen human"
+      },
+      {
+        "drug_id": "DDInter739",
+        "name": "Flax seed",
+        "n_partners": 1,
+        "name_norm": "flax seed",
+        "lookup_name": "Flax seed"
+      },
+      {
+        "drug_id": "DDInter772",
+        "name": "Follitropin",
+        "n_partners": 1,
+        "name_norm": "follitropin",
+        "lookup_name": "Follitropin"
+      },
+      {
+        "drug_id": "DDInter773",
+        "name": "Fomepizole",
+        "n_partners": 1,
+        "name_norm": "fomepizole",
+        "lookup_name": "Fomepizole"
+      },
+      {
+        "drug_id": "DDInter823",
+        "name": "Glatiramer",
+        "n_partners": 1,
+        "name_norm": "glatiramer",
+        "lookup_name": "Glatiramer"
+      },
+      {
+        "drug_id": "DDInter838",
+        "name": "Gonadorelin",
+        "n_partners": 1,
+        "name_norm": "gonadorelin",
+        "lookup_name": "Gonadorelin"
+      },
+      {
+        "drug_id": "DDInter861",
+        "name": "Hexachlorophene (topical)",
+        "n_partners": 1,
+        "name_norm": "hexachlorophene",
+        "lookup_name": "Hexachlorophene"
+      },
+      {
+        "drug_id": "DDInter862",
+        "name": "Hexaminolevulinate",
+        "n_partners": 1,
+        "name_norm": "hexaminolevulinate",
+        "lookup_name": "Hexaminolevulinate"
+      },
+      {
+        "drug_id": "DDInter910",
+        "name": "Imiglucerase",
+        "n_partners": 1,
+        "name_norm": "imiglucerase",
+        "lookup_name": "Imiglucerase"
+      },
+      {
+        "drug_id": "DDInter968",
+        "name": "Ipecac",
+        "n_partners": 1,
+        "name_norm": "ipecac",
+        "lookup_name": "Ipecac"
+      },
+      {
+        "drug_id": "DDInter999",
+        "name": "Ivermectin (topical)",
+        "n_partners": 1,
+        "name_norm": "ivermectin",
+        "lookup_name": "Ivermectin"
+      },
+      {
+        "drug_id": "DDInter1100",
+        "name": "Lubiprostone",
+        "n_partners": 1,
+        "name_norm": "lubiprostone",
+        "lookup_name": "Lubiprostone"
+      },
+      {
+        "drug_id": "DDInter1107",
+        "name": "Lutein",
+        "n_partners": 1,
+        "name_norm": "lutein",
+        "lookup_name": "Lutein"
+      },
+      {
+        "drug_id": "DDInter1121",
+        "name": "Manganese (chloride)",
+        "n_partners": 1,
+        "name_norm": "manganese",
+        "lookup_name": "Manganese"
+      },
+      {
+        "drug_id": "DDInter1122",
+        "name": "Manganese (sulfate)",
+        "n_partners": 1,
+        "name_norm": "manganese",
+        "lookup_name": "Manganese"
+      },
+      {
+        "drug_id": "DDInter1148",
+        "name": "Menotropins",
+        "n_partners": 1,
+        "name_norm": "menotropins",
+        "lookup_name": "Menotropins"
+      },
+      {
+        "drug_id": "DDInter1216",
+        "name": "Migalastat",
+        "n_partners": 1,
+        "name_norm": "migalastat",
+        "lookup_name": "Migalastat"
+      },
+      {
+        "drug_id": "DDInter1218",
+        "name": "Miglustat",
+        "n_partners": 1,
+        "name_norm": "miglustat",
+        "lookup_name": "Miglustat"
+      },
+      {
+        "drug_id": "DDInter1219",
+        "name": "Milk thistle",
+        "n_partners": 1,
+        "name_norm": "milk thistle",
+        "lookup_name": "Milk thistle"
+      },
+      {
+        "drug_id": "DDInter1273",
+        "name": "Nedocromil",
+        "n_partners": 1,
+        "name_norm": "nedocromil",
+        "lookup_name": "Nedocromil"
+      },
+      {
+        "drug_id": "DDInter1310",
+        "name": "Norelgestromin",
+        "n_partners": 1,
+        "name_norm": "norelgestromin",
+        "lookup_name": "Norelgestromin"
+      },
+      {
+        "drug_id": "DDInter1373",
+        "name": "Oxyquinoline (topical)",
+        "n_partners": 1,
+        "name_norm": "oxyquinoline",
+        "lookup_name": "Oxyquinoline"
+      },
+      {
+        "drug_id": "DDInter1403",
+        "name": "Pegaptanib (ophthalmic)",
+        "n_partners": 1,
+        "name_norm": "pegaptanib",
+        "lookup_name": "Pegaptanib"
+      },
+      {
+        "drug_id": "DDInter1418",
+        "name": "Penciclovir (topical)",
+        "n_partners": 1,
+        "name_norm": "penciclovir",
+        "lookup_name": "Penciclovir"
+      },
+      {
+        "drug_id": "DDInter1434",
+        "name": "Pertuzumab",
+        "n_partners": 1,
+        "name_norm": "pertuzumab",
+        "lookup_name": "Pertuzumab"
+      },
+      {
+        "drug_id": "DDInter1483",
+        "name": "Plecanatide",
+        "n_partners": 1,
+        "name_norm": "plecanatide",
+        "lookup_name": "Plecanatide"
+      },
+      {
+        "drug_id": "DDInter1551",
+        "name": "Pyrophosphoric acid",
+        "n_partners": 1,
+        "name_norm": "pyrophosphoric acid",
+        "lookup_name": "Pyrophosphoric acid"
+      },
+      {
+        "drug_id": "DDInter1558",
+        "name": "Quinupristin",
+        "n_partners": 1,
+        "name_norm": "quinupristin",
+        "lookup_name": "Quinupristin"
+      },
+      {
+        "drug_id": "DDInter1617",
+        "name": "Romiplostim",
+        "n_partners": 1,
+        "name_norm": "romiplostim",
+        "lookup_name": "Romiplostim"
+      },
+      {
+        "drug_id": "DDInter1669",
+        "name": "Silver (topical)",
+        "n_partners": 1,
+        "name_norm": "silver",
+        "lookup_name": "Silver"
+      },
+      {
+        "drug_id": "DDInter1688",
+        "name": "Sodium glycerophosphate",
+        "n_partners": 1,
+        "name_norm": "glycerophosphate",
+        "lookup_name": "Sodium glycerophosphate"
+      },
+      {
+        "drug_id": "DDInter1706",
+        "name": "Spectinomycin",
+        "n_partners": 1,
+        "name_norm": "spectinomycin",
+        "lookup_name": "Spectinomycin"
+      },
+      {
+        "drug_id": "DDInter1720",
+        "name": "Sulfacetamide (ophthalmic)",
+        "n_partners": 1,
+        "name_norm": "sulfacetamide",
+        "lookup_name": "Sulfacetamide"
+      },
+      {
+        "drug_id": "DDInter1786",
+        "name": "Tetrofosmin",
+        "n_partners": 1,
+        "name_norm": "tetrofosmin",
+        "lookup_name": "Tetrofosmin"
+      },
+      {
+        "drug_id": "DDInter1794",
+        "name": "Thimerosal (topical)",
+        "n_partners": 1,
+        "name_norm": "thimerosal",
+        "lookup_name": "Thimerosal"
+      },
+      {
+        "drug_id": "DDInter1813",
+        "name": "Tioconazole",
+        "n_partners": 1,
+        "name_norm": "tioconazole",
+        "lookup_name": "Tioconazole"
+      },
+      {
+        "drug_id": "DDInter1869",
+        "name": "Triheptanoin",
+        "n_partners": 1,
+        "name_norm": "triheptanoin",
+        "lookup_name": "Triheptanoin"
+      },
+      {
+        "drug_id": "DDInter1904",
+        "name": "Urofollitropin",
+        "n_partners": 1,
+        "name_norm": "urofollitropin",
+        "lookup_name": "Urofollitropin"
+      },
+      {
+        "drug_id": "DDInter1930",
+        "name": "Vibegron",
+        "n_partners": 1,
+        "name_norm": "vibegron",
+        "lookup_name": "Vibegron"
+      },
+      {
+        "drug_id": "DDInter1944",
+        "name": "Von Willebrand Factor Human",
+        "n_partners": 1,
+        "name_norm": "von willebrand factor human",
+        "lookup_name": "Von Willebrand Factor Human"
+      },
+      {
+        "drug_id": "DDInter2",
+        "name": "Abaloparatide",
+        "n_partners": 2,
+        "name_norm": "abaloparatide",
+        "lookup_name": "Abaloparatide"
+      },
+      {
+        "drug_id": "DDInter167",
+        "name": "Bazedoxifene",
+        "n_partners": 2,
+        "name_norm": "bazedoxifene",
+        "lookup_name": "Bazedoxifene"
+      },
+      {
+        "drug_id": "DDInter194",
+        "name": "Beta carotene",
+        "n_partners": 2,
+        "name_norm": "beta carotene",
+        "lookup_name": "Beta carotene"
+      },
+      {
+        "drug_id": "DDInter238",
+        "name": "Brinzolamide (ophthalmic)",
+        "n_partners": 2,
+        "name_norm": "brinzolamide",
+        "lookup_name": "Brinzolamide"
+      },
+      {
+        "drug_id": "DDInter371",
+        "name": "Chondroitin sulfate",
+        "n_partners": 2,
+        "name_norm": "chondroitin",
+        "lookup_name": "Chondroitin sulfate"
+      },
+      {
+        "drug_id": "DDInter420",
+        "name": "Coagulation Factor IX Human",
+        "n_partners": 2,
+        "name_norm": "coagulation factor ix human",
+        "lookup_name": "Coagulation Factor IX Human"
+      },
+      {
+        "drug_id": "DDInter446",
+        "name": "Cranberry",
+        "n_partners": 2,
+        "name_norm": "cranberry",
+        "lookup_name": "Cranberry"
+      },
+      {
+        "drug_id": "DDInter447",
+        "name": "Creatine",
+        "n_partners": 2,
+        "name_norm": "creatine",
+        "lookup_name": "Creatine"
+      },
+      {
+        "drug_id": "DDInter588",
+        "name": "Dorzolamide (ophthalmic)",
+        "n_partners": 2,
+        "name_norm": "dorzolamide",
+        "lookup_name": "Dorzolamide"
+      },
+      {
+        "drug_id": "DDInter617",
+        "name": "Econazole (topical)",
+        "n_partners": 2,
+        "name_norm": "econazole",
+        "lookup_name": "Econazole"
+      },
+      {
+        "drug_id": "DDInter729",
+        "name": "Ferumoxsil",
+        "n_partners": 2,
+        "name_norm": "ferumoxsil",
+        "lookup_name": "Ferumoxsil"
+      },
+      {
+        "drug_id": "DDInter829",
+        "name": "Glucosamine",
+        "n_partners": 2,
+        "name_norm": "glucosamine",
+        "lookup_name": "Glucosamine"
+      },
+      {
+        "drug_id": "DDInter871",
+        "name": "Human immunoglobulin G (intramuscular)",
+        "n_partners": 2,
+        "name_norm": "human immunoglobulin g",
+        "lookup_name": "Human immunoglobulin G"
+      },
+      {
+        "drug_id": "DDInter874",
+        "name": "Human immunoglobulin G (subcutaneous)",
+        "n_partners": 2,
+        "name_norm": "human immunoglobulin g",
+        "lookup_name": "Human immunoglobulin G"
+      },
+      {
+        "drug_id": "DDInter880",
+        "name": "Hyaluronic acid",
+        "n_partners": 2,
+        "name_norm": "hyaluronic acid",
+        "lookup_name": "Hyaluronic acid"
+      },
+      {
+        "drug_id": "DDInter950",
+        "name": "Inulin",
+        "n_partners": 2,
+        "name_norm": "inulin",
+        "lookup_name": "Inulin"
+      },
+      {
+        "drug_id": "DDInter956",
+        "name": "Iodine (topical)",
+        "n_partners": 2,
+        "name_norm": "iodine",
+        "lookup_name": "Iodine"
+      },
+      {
+        "drug_id": "DDInter1025",
+        "name": "Laronidase",
+        "n_partners": 2,
+        "name_norm": "laronidase",
+        "lookup_name": "Laronidase"
+      },
+      {
+        "drug_id": "DDInter1138",
+        "name": "Medrysone (ophthalmic)",
+        "n_partners": 2,
+        "name_norm": "medrysone",
+        "lookup_name": "Medrysone"
+      },
+      {
+        "drug_id": "DDInter1183",
+        "name": "Methyl salicylate (topical)",
+        "n_partners": 2,
+        "name_norm": "methyl salicylate",
+        "lookup_name": "Methyl salicylate"
+      },
+      {
+        "drug_id": "DDInter1345",
+        "name": "Oprelvekin",
+        "n_partners": 2,
+        "name_norm": "oprelvekin",
+        "lookup_name": "Oprelvekin"
+      },
+      {
+        "drug_id": "DDInter1367",
+        "name": "Oxygen",
+        "n_partners": 2,
+        "name_norm": "oxygen",
+        "lookup_name": "Oxygen"
+      },
+      {
+        "drug_id": "DDInter1390",
+        "name": "Papaya",
+        "n_partners": 2,
+        "name_norm": "papaya",
+        "lookup_name": "Papaya"
+      },
+      {
+        "drug_id": "DDInter1402",
+        "name": "Pegademase",
+        "n_partners": 2,
+        "name_norm": "pegademase",
+        "lookup_name": "Pegademase"
+      },
+      {
+        "drug_id": "DDInter1456",
+        "name": "Phenylephrine (otic)",
+        "n_partners": 2,
+        "name_norm": "phenylephrine",
+        "lookup_name": "Phenylephrine"
+      },
+      {
+        "drug_id": "DDInter1546",
+        "name": "Pyrantel",
+        "n_partners": 2,
+        "name_norm": "pyrantel",
+        "lookup_name": "Pyrantel"
+      },
+      {
+        "drug_id": "DDInter1603",
+        "name": "Risdiplam",
+        "n_partners": 2,
+        "name_norm": "risdiplam",
+        "lookup_name": "Risdiplam"
+      },
+      {
+        "drug_id": "DDInter1674",
+        "name": "Simethicone",
+        "n_partners": 2,
+        "name_norm": "simethicone",
+        "lookup_name": "Simethicone"
+      },
+      {
+        "drug_id": "DDInter1684",
+        "name": "Sodium cellulose phosphate",
+        "n_partners": 2,
+        "name_norm": "cellulose",
+        "lookup_name": "Sodium cellulose phosphate"
+      },
+      {
+        "drug_id": "DDInter1685",
+        "name": "Sodium chloride",
+        "n_partners": 2,
+        "name_norm": "chloride",
+        "lookup_name": "Sodium chloride"
+      },
+      {
+        "drug_id": "DDInter1689",
+        "name": "Sodium iodide",
+        "n_partners": 2,
+        "name_norm": "iodide",
+        "lookup_name": "Sodium iodide"
+      },
+      {
+        "drug_id": "DDInter1703",
+        "name": "Sorbitol",
+        "n_partners": 2,
+        "name_norm": "sorbitol",
+        "lookup_name": "Sorbitol"
+      },
+      {
+        "drug_id": "DDInter1807",
+        "name": "Tilmanocept",
+        "n_partners": 2,
+        "name_norm": "tilmanocept",
+        "lookup_name": "Tilmanocept"
+      },
+      {
+        "drug_id": "DDInter102",
+        "name": "Antihemophilic factor, human recombinant",
+        "n_partners": 3,
+        "name_norm": "antihemophilic factor, human recombinant",
+        "lookup_name": "Antihemophilic factor, human recombinant"
+      },
+      {
+        "drug_id": "DDInter144",
+        "name": "Avelumab",
+        "n_partners": 3,
+        "name_norm": "avelumab",
+        "lookup_name": "Avelumab"
+      },
+      {
+        "drug_id": "DDInter151",
+        "name": "Azelaic acid",
+        "n_partners": 3,
+        "name_norm": "azelaic acid",
+        "lookup_name": "Azelaic acid"
+      },
+      {
+        "drug_id": "DDInter430",
+        "name": "Coenzyme M",
+        "n_partners": 3,
+        "name_norm": "coenzyme m",
+        "lookup_name": "Coenzyme M"
+      },
+      {
+        "drug_id": "DDInter443",
+        "name": "Copper oxodotreotide Cu-64",
+        "n_partners": 3,
+        "name_norm": "copper oxodotreotide cu-64",
+        "lookup_name": "Copper oxodotreotide Cu-64"
+      },
+      {
+        "drug_id": "DDInter455",
+        "name": "Cyclopentolate (ophthalmic)",
+        "n_partners": 3,
+        "name_norm": "cyclopentolate",
+        "lookup_name": "Cyclopentolate"
+      },
+      {
+        "drug_id": "DDInter467",
+        "name": "Dalbavancin",
+        "n_partners": 3,
+        "name_norm": "dalbavancin",
+        "lookup_name": "Dalbavancin"
+      },
+      {
+        "drug_id": "DDInter567",
+        "name": "Dinoprostone (topical)",
+        "n_partners": 3,
+        "name_norm": "dinoprostone",
+        "lookup_name": "Dinoprostone"
+      },
+      {
+        "drug_id": "DDInter570",
+        "name": "Diphenhydramine (topical)",
+        "n_partners": 3,
+        "name_norm": "diphenhydramine",
+        "lookup_name": "Diphenhydramine"
+      },
+      {
+        "drug_id": "DDInter589",
+        "name": "Dotatate",
+        "n_partners": 3,
+        "name_norm": "dotatate",
+        "lookup_name": "Dotatate"
+      },
+      {
+        "drug_id": "DDInter635",
+        "name": "Emicizumab",
+        "n_partners": 3,
+        "name_norm": "emicizumab",
+        "lookup_name": "Emicizumab"
+      },
+      {
+        "drug_id": "DDInter693",
+        "name": "Ethiodized oil",
+        "n_partners": 3,
+        "name_norm": "ethiodized oil",
+        "lookup_name": "Ethiodized oil"
+      },
+      {
+        "drug_id": "DDInter780",
+        "name": "Fosfomycin",
+        "n_partners": 3,
+        "name_norm": "fosfomycin",
+        "lookup_name": "Fosfomycin"
+      },
+      {
+        "drug_id": "DDInter866",
+        "name": "Homatropine (ophthalmic)",
+        "n_partners": 3,
+        "name_norm": "homatropine",
+        "lookup_name": "Homatropine"
+      },
+      {
+        "drug_id": "DDInter919",
+        "name": "Indium In-111 pentetate",
+        "n_partners": 3,
+        "name_norm": "indium in-111 pentetate",
+        "lookup_name": "Indium In-111 pentetate"
+      },
+      {
+        "drug_id": "DDInter920",
+        "name": "Indium In-111 pentetreotide",
+        "n_partners": 3,
+        "name_norm": "indium in-111 pentetreotide",
+        "lookup_name": "Indium In-111 pentetreotide"
+      },
+      {
+        "drug_id": "DDInter955",
+        "name": "Iodine",
+        "n_partners": 3,
+        "name_norm": "iodine",
+        "lookup_name": "Iodine"
+      },
+      {
+        "drug_id": "DDInter1210",
+        "name": "Miconazole (topical)",
+        "n_partners": 3,
+        "name_norm": "miconazole",
+        "lookup_name": "Miconazole"
+      },
+      {
+        "drug_id": "DDInter1317",
+        "name": "Novobiocin",
+        "n_partners": 3,
+        "name_norm": "novobiocin",
+        "lookup_name": "Novobiocin"
+      },
+      {
+        "drug_id": "DDInter1503",
+        "name": "Pralidoxime",
+        "n_partners": 3,
+        "name_norm": "pralidoxime",
+        "lookup_name": "Pralidoxime"
+      },
+      {
+        "drug_id": "DDInter1591",
+        "name": "Rifamycin",
+        "n_partners": 3,
+        "name_norm": "rifamycin",
+        "lookup_name": "Rifamycin"
+      },
+      {
+        "drug_id": "DDInter1885",
+        "name": "Tropicamide (ophthalmic)",
+        "n_partners": 3,
+        "name_norm": "tropicamide",
+        "lookup_name": "Tropicamide"
+      },
+      {
+        "drug_id": "DDInter34",
+        "name": "Agalsidase beta",
+        "n_partners": 4,
+        "name_norm": "agalsidase beta",
+        "lookup_name": "Agalsidase beta"
+      },
+      {
+        "drug_id": "DDInter213",
+        "name": "Bismuth subcitrate potassium",
+        "n_partners": 4,
+        "name_norm": "bismuth subcitrate",
+        "lookup_name": "Bismuth subcitrate potassium"
+      },
+      {
+        "drug_id": "DDInter308",
+        "name": "Cedazuridine",
+        "n_partners": 4,
+        "name_norm": "cedazuridine",
+        "lookup_name": "Cedazuridine"
+      },
+      {
+        "drug_id": "DDInter353",
+        "name": "Chloramphenicol (otic)",
+        "n_partners": 4,
+        "name_norm": "chloramphenicol",
+        "lookup_name": "Chloramphenicol"
+      },
+      {
+        "drug_id": "DDInter423",
+        "name": "Coal tar (topical)",
+        "n_partners": 4,
+        "name_norm": "coal tar",
+        "lookup_name": "Coal tar"
+      },
+      {
+        "drug_id": "DDInter436",
+        "name": "Collagenase clostridium histolyticum (topical)",
+        "n_partners": 4,
+        "name_norm": "collagenase clostridium histolyticum",
+        "lookup_name": "Collagenase clostridium histolyticum"
+      },
+      {
+        "drug_id": "DDInter530",
+        "name": "Dextrothyroxine",
+        "n_partners": 4,
+        "name_norm": "dextrothyroxine",
+        "lookup_name": "Dextrothyroxine"
+      },
+      {
+        "drug_id": "DDInter579",
+        "name": "Docusate",
+        "n_partners": 4,
+        "name_norm": "docusate",
+        "lookup_name": "Docusate"
+      },
+      {
+        "drug_id": "DDInter586",
+        "name": "Doripenem",
+        "n_partners": 4,
+        "name_norm": "doripenem",
+        "lookup_name": "Doripenem"
+      },
+      {
+        "drug_id": "DDInter599",
+        "name": "Doxycycline (topical)",
+        "n_partners": 4,
+        "name_norm": "doxycycline",
+        "lookup_name": "Doxycycline"
+      },
+      {
+        "drug_id": "DDInter618",
+        "name": "Eculizumab",
+        "n_partners": 4,
+        "name_norm": "eculizumab",
+        "lookup_name": "Eculizumab"
+      },
+      {
+        "drug_id": "DDInter728",
+        "name": "Ferumoxides",
+        "n_partners": 4,
+        "name_norm": "ferumoxides",
+        "lookup_name": "Ferumoxides"
+      },
+      {
+        "drug_id": "DDInter1211",
+        "name": "Microcrystalline cellulose",
+        "n_partners": 4,
+        "name_norm": "microcrystalline cellulose",
+        "lookup_name": "Microcrystalline cellulose"
+      },
+      {
+        "drug_id": "DDInter1272",
+        "name": "Necitumumab",
+        "n_partners": 4,
+        "name_norm": "necitumumab",
+        "lookup_name": "Necitumumab"
+      },
+      {
+        "drug_id": "DDInter1574",
+        "name": "Ravulizumab",
+        "n_partners": 4,
+        "name_norm": "ravulizumab",
+        "lookup_name": "Ravulizumab"
+      },
+      {
+        "drug_id": "DDInter1583",
+        "name": "Resorcinol (topical)",
+        "n_partners": 4,
+        "name_norm": "resorcinol",
+        "lookup_name": "Resorcinol"
+      },
+      {
+        "drug_id": "DDInter1820",
+        "name": "Tivozanib",
+        "n_partners": 4,
+        "name_norm": "tivozanib",
+        "lookup_name": "Tivozanib"
+      },
+      {
+        "drug_id": "DDInter17",
+        "name": "Acetohydroxamic acid",
+        "n_partners": 5,
+        "name_norm": "acetohydroxamic acid",
+        "lookup_name": "Acetohydroxamic acid"
+      },
+      {
+        "drug_id": "DDInter91",
+        "name": "Amrinone",
+        "n_partners": 5,
+        "name_norm": "amrinone",
+        "lookup_name": "Amrinone"
+      },
+      {
+        "drug_id": "DDInter101",
+        "name": "Anti-inhibitor coagulant complex",
+        "n_partners": 5,
+        "name_norm": "anti-inhibitor coagulant complex",
+        "lookup_name": "Anti-inhibitor coagulant complex"
+      },
+      {
+        "drug_id": "DDInter186",
+        "name": "Benzoyl peroxide (topical)",
+        "n_partners": 5,
+        "name_norm": "benzoyl peroxide",
+        "lookup_name": "Benzoyl peroxide"
+      },
+      {
+        "drug_id": "DDInter421",
+        "name": "Coagulation factor VIIa Recombinant Human",
+        "n_partners": 5,
+        "name_norm": "coagulation factor viia recombinant human",
+        "lookup_name": "Coagulation factor VIIa Recombinant Human"
+      },
+      {
+        "drug_id": "DDInter442",
+        "name": "Copper gluconate",
+        "n_partners": 5,
+        "name_norm": "copper gluconate",
+        "lookup_name": "Copper gluconate"
+      },
+      {
+        "drug_id": "DDInter709",
+        "name": "Factor IX Complex (Human)",
+        "n_partners": 5,
+        "name_norm": "factor ix complex",
+        "lookup_name": "Factor IX Complex"
+      },
+      {
+        "drug_id": "DDInter723",
+        "name": "Ferric carboxymaltose",
+        "n_partners": 5,
+        "name_norm": "ferric carboxymaltose",
+        "lookup_name": "Ferric carboxymaltose"
+      },
+      {
+        "drug_id": "DDInter724",
+        "name": "Ferric derisomaltose",
+        "n_partners": 5,
+        "name_norm": "ferric derisomaltose",
+        "lookup_name": "Ferric derisomaltose"
+      },
+      {
+        "drug_id": "DDInter730",
+        "name": "Ferumoxytol",
+        "n_partners": 5,
+        "name_norm": "ferumoxytol",
+        "lookup_name": "Ferumoxytol"
+      },
+      {
+        "drug_id": "DDInter830",
+        "name": "Glutamic acid",
+        "n_partners": 5,
+        "name_norm": "glutamic acid",
+        "lookup_name": "Glutamic acid"
+      },
+      {
+        "drug_id": "DDInter976",
+        "name": "Iron Dextran",
+        "n_partners": 5,
+        "name_norm": "iron dextran",
+        "lookup_name": "Iron Dextran"
+      },
+      {
+        "drug_id": "DDInter1057",
+        "name": "Levomefolic acid",
+        "n_partners": 5,
+        "name_norm": "levomefolic acid",
+        "lookup_name": "Levomefolic acid"
+      },
+      {
+        "drug_id": "DDInter1058",
+        "name": "Levomefolic acid (calcium)",
+        "n_partners": 5,
+        "name_norm": "levomefolic acid",
+        "lookup_name": "Levomefolic acid"
+      },
+      {
+        "drug_id": "DDInter1129",
+        "name": "Mebrofenin",
+        "n_partners": 5,
+        "name_norm": "mebrofenin",
+        "lookup_name": "Mebrofenin"
+      },
+      {
+        "drug_id": "DDInter1171",
+        "name": "Methionine",
+        "n_partners": 5,
+        "name_norm": "methionine",
+        "lookup_name": "Methionine"
+      },
+      {
+        "drug_id": "DDInter1178",
+        "name": "Methoxsalen (topical)",
+        "n_partners": 5,
+        "name_norm": "methoxsalen",
+        "lookup_name": "Methoxsalen"
+      },
+      {
+        "drug_id": "DDInter1208",
+        "name": "Micafungin",
+        "n_partners": 5,
+        "name_norm": "micafungin",
+        "lookup_name": "Micafungin"
+      },
+      {
+        "drug_id": "DDInter1221",
+        "name": "Milrinone",
+        "n_partners": 5,
+        "name_norm": "milrinone",
+        "lookup_name": "Milrinone"
+      },
+      {
+        "drug_id": "DDInter1260",
+        "name": "Nalmefene",
+        "n_partners": 5,
+        "name_norm": "nalmefene",
+        "lookup_name": "Nalmefene"
+      },
+      {
+        "drug_id": "DDInter1292",
+        "name": "Nifurtimox",
+        "n_partners": 5,
+        "name_norm": "nifurtimox",
+        "lookup_name": "Nifurtimox"
+      },
+      {
+        "drug_id": "DDInter1307",
+        "name": "Nitrous oxide",
+        "n_partners": 5,
+        "name_norm": "nitrous oxide",
+        "lookup_name": "Nitrous oxide"
+      },
+      {
+        "drug_id": "DDInter1393",
+        "name": "Parathyroid hormone",
+        "n_partners": 5,
+        "name_norm": "parathyroid hormone",
+        "lookup_name": "Parathyroid hormone"
+      },
+      {
+        "drug_id": "DDInter1395",
+        "name": "Paritaprevir",
+        "n_partners": 5,
+        "name_norm": "paritaprevir",
+        "lookup_name": "Paritaprevir"
+      },
+      {
+        "drug_id": "DDInter1636",
+        "name": "Salmon calcitonin",
+        "n_partners": 5,
+        "name_norm": "salmon calcitonin",
+        "lookup_name": "Salmon calcitonin"
+      },
+      {
+        "drug_id": "DDInter1645",
+        "name": "Saw palmetto",
+        "n_partners": 5,
+        "name_norm": "saw palmetto",
+        "lookup_name": "Saw palmetto"
+      },
+      {
+        "drug_id": "DDInter1687",
+        "name": "Sodium ferric gluconate complex",
+        "n_partners": 5,
+        "name_norm": "ferric gluconate complex",
+        "lookup_name": "Sodium ferric gluconate complex"
+      },
+      {
+        "drug_id": "DDInter1691",
+        "name": "Sodium phosphate, monobasic",
+        "n_partners": 5,
+        "name_norm": ", monobasic",
+        "lookup_name": "Sodium phosphate, monobasic"
+      },
+      {
+        "drug_id": "DDInter1784",
+        "name": "Tetracycline (topical)",
+        "n_partners": 5,
+        "name_norm": "tetracycline",
+        "lookup_name": "Tetracycline"
+      },
+      {
+        "drug_id": "DDInter1877",
+        "name": "Trioxsalen",
+        "n_partners": 5,
+        "name_norm": "trioxsalen",
+        "lookup_name": "Trioxsalen"
+      },
+      {
+        "drug_id": "DDInter1914",
+        "name": "Valrubicin",
+        "n_partners": 5,
+        "name_norm": "valrubicin",
+        "lookup_name": "Valrubicin"
+      }
+    ],
+    "top_drugs": [
+      {
+        "rank": 1,
+        "drug_id": "DDInter513",
+        "name": "Dexamethasone",
+        "n_partners": 910,
+        "name_norm": "dexamethasone"
+      },
+      {
+        "rank": 2,
+        "drug_id": "DDInter1735",
+        "name": "Tacrolimus",
+        "n_partners": 866,
+        "name_norm": "tacrolimus"
+      },
+      {
+        "rank": 3,
+        "drug_id": "DDInter1951",
+        "name": "Warfarin",
+        "n_partners": 864,
+        "name_norm": "warfarin"
+      },
+      {
+        "rank": 4,
+        "drug_id": "DDInter1533",
+        "name": "Promethazine",
+        "n_partners": 832,
+        "name_norm": "promethazine"
+      },
+      {
+        "rank": 5,
+        "drug_id": "DDInter393",
+        "name": "Clarithromycin",
+        "n_partners": 822,
+        "name_norm": "clarithromycin"
+      },
+      {
+        "rank": 6,
+        "drug_id": "DDInter458",
+        "name": "Cyclosporine",
+        "n_partners": 816,
+        "name_norm": "cyclosporine"
+      },
+      {
+        "rank": 7,
+        "drug_id": "DDInter1515",
+        "name": "Prednisone",
+        "n_partners": 805,
+        "name_norm": "prednisone"
+      },
+      {
+        "rank": 8,
+        "drug_id": "DDInter1789",
+        "name": "Thalidomide",
+        "n_partners": 785,
+        "name_norm": "thalidomide"
+      },
+      {
+        "rank": 9,
+        "drug_id": "DDInter743",
+        "name": "Fluconazole",
+        "n_partners": 783,
+        "name_norm": "fluconazole"
+      },
+      {
+        "rank": 10,
+        "drug_id": "DDInter1174",
+        "name": "Methotrexate",
+        "n_partners": 781,
+        "name_norm": "methotrexate"
+      },
+      {
+        "rank": 11,
+        "drug_id": "DDInter670",
+        "name": "Erythromycin",
+        "n_partners": 754,
+        "name_norm": "erythromycin"
+      },
+      {
+        "rank": 12,
+        "drug_id": "DDInter1632",
+        "name": "Salbutamol",
+        "n_partners": 753,
+        "name_norm": "albuterol"
+      },
+      {
+        "rank": 13,
+        "drug_id": "DDInter1513",
+        "name": "Prednisolone",
+        "n_partners": 751,
+        "name_norm": "prednisolone"
+      },
+      {
+        "rank": 14,
+        "drug_id": "DDInter593",
+        "name": "Doxepin",
+        "n_partners": 734,
+        "name_norm": "doxepin"
+      },
+      {
+        "rank": 15,
+        "drug_id": "DDInter1376",
+        "name": "Ozanimod",
+        "n_partners": 733,
+        "name_norm": "ozanimod"
+      },
+      {
+        "rank": 16,
+        "drug_id": "DDInter885",
+        "name": "Hydrocortisone",
+        "n_partners": 722,
+        "name_norm": "hydrocortisone"
+      },
+      {
+        "rank": 17,
+        "drug_id": "DDInter1244",
+        "name": "Morphine",
+        "n_partners": 718,
+        "name_norm": "morphine"
+      },
+      {
+        "rank": 18,
+        "drug_id": "DDInter1675",
+        "name": "Simvastatin",
+        "n_partners": 695,
+        "name_norm": "simvastatin"
+      },
+      {
+        "rank": 19,
+        "drug_id": "DDInter1855",
+        "name": "Triamcinolone",
+        "n_partners": 695,
+        "name_norm": "triamcinolone"
+      },
+      {
+        "rank": 20,
+        "drug_id": "DDInter905",
+        "name": "Idelalisib",
+        "n_partners": 693,
+        "name_norm": "idelalisib"
+      },
+      {
+        "rank": 21,
+        "drug_id": "DDInter1191",
+        "name": "Methylprednisolone",
+        "n_partners": 686,
+        "name_norm": "methylprednisolone"
+      },
+      {
+        "rank": 22,
+        "drug_id": "DDInter484",
+        "name": "Dasatinib",
+        "n_partners": 686,
+        "name_norm": "dasatinib"
+      },
+      {
+        "rank": 23,
+        "drug_id": "DDInter900",
+        "name": "Ibuprofen",
+        "n_partners": 681,
+        "name_norm": "ibuprofen"
+      },
+      {
+        "rank": 24,
+        "drug_id": "DDInter1033",
+        "name": "Leflunomide",
+        "n_partners": 676,
+        "name_norm": "leflunomide"
+      },
+      {
+        "rank": 25,
+        "drug_id": "DDInter909",
+        "name": "Imatinib",
+        "n_partners": 672,
+        "name_norm": "imatinib"
+      }
+    ]
+  },
+  "severity": {
+    "total_pairs": 160235,
+    "known_severity_pairs": 130422,
+    "excluded_unknown_pairs": 29813,
+    "binary_major_count": 26914,
+    "binary_moderate_plus_minor_count": 103508,
+    "binary_major_rate_pct": 20.64,
+    "rows": [
+      {
+        "severity": "Major",
+        "n_pairs": 26914,
+        "pct_all_pairs": 16.8,
+        "pct_known_pairs": 20.64
+      },
+      {
+        "severity": "Moderate",
+        "n_pairs": 96675,
+        "pct_all_pairs": 60.33,
+        "pct_known_pairs": 74.12
+      },
+      {
+        "severity": "Minor",
+        "n_pairs": 6833,
+        "pct_all_pairs": 4.26,
+        "pct_known_pairs": 5.24
+      },
+      {
+        "severity": "Unknown",
+        "n_pairs": 29813,
+        "pct_all_pairs": 18.61,
+        "pct_known_pairs": null
+      }
+    ]
+  },
+  "source_files": {
+    "total_unique_pairs": 160235,
+    "sum_file_memberships": 222383,
+    "per_file_rows": [
+      {
+        "source_file": "A",
+        "total_pairs_present": 56367,
+        "exclusive_pairs": 30224,
+        "shared_pairs": 26143,
+        "pct_of_unique_pairs": 35.18,
+        "Major": 4906,
+        "Moderate": 33057,
+        "Minor": 3637,
+        "Unknown": 14767
+      },
+      {
+        "source_file": "B",
+        "total_pairs_present": 15140,
+        "exclusive_pairs": 7422,
+        "shared_pairs": 7718,
+        "pct_of_unique_pairs": 9.45,
+        "Major": 2739,
+        "Moderate": 7359,
+        "Minor": 800,
+        "Unknown": 4242
+      },
+      {
+        "source_file": "D",
+        "total_pairs_present": 25681,
+        "exclusive_pairs": 6616,
+        "shared_pairs": 19065,
+        "pct_of_unique_pairs": 16.03,
+        "Major": 2314,
+        "Moderate": 13519,
+        "Minor": 2015,
+        "Unknown": 7833
+      },
+      {
+        "source_file": "H",
+        "total_pairs_present": 11727,
+        "exclusive_pairs": 3377,
+        "shared_pairs": 8350,
+        "pct_of_unique_pairs": 7.32,
+        "Major": 1203,
+        "Moderate": 7051,
+        "Minor": 707,
+        "Unknown": 2766
+      },
+      {
+        "source_file": "L",
+        "total_pairs_present": 65389,
+        "exclusive_pairs": 47974,
+        "shared_pairs": 17415,
+        "pct_of_unique_pairs": 40.81,
+        "Major": 15915,
+        "Moderate": 39985,
+        "Minor": 2076,
+        "Unknown": 7413
+      },
+      {
+        "source_file": "P",
+        "total_pairs_present": 5492,
+        "exclusive_pairs": 2474,
+        "shared_pairs": 3018,
+        "pct_of_unique_pairs": 3.43,
+        "Major": 1278,
+        "Moderate": 3270,
+        "Minor": 278,
+        "Unknown": 666
+      },
+      {
+        "source_file": "R",
+        "total_pairs_present": 30563,
+        "exclusive_pairs": 13717,
+        "shared_pairs": 16846,
+        "pct_of_unique_pairs": 19.07,
+        "Major": 2617,
+        "Moderate": 19675,
+        "Minor": 1138,
+        "Unknown": 7133
+      },
+      {
+        "source_file": "V",
+        "total_pairs_present": 12024,
+        "exclusive_pairs": 4605,
+        "shared_pairs": 7419,
+        "pct_of_unique_pairs": 7.5,
+        "Major": 2924,
+        "Moderate": 6451,
+        "Minor": 287,
+        "Unknown": 2362
+      }
+    ],
+    "multiplicity_rows": [
+      {
+        "n_source_files": 1,
+        "n_pairs": 116409,
+        "pct_pairs": 72.65
+      },
+      {
+        "n_source_files": 2,
+        "n_pairs": 32783,
+        "pct_pairs": 20.46
+      },
+      {
+        "n_source_files": 3,
+        "n_pairs": 5467,
+        "pct_pairs": 3.41
+      },
+      {
+        "n_source_files": 4,
+        "n_pairs": 4028,
+        "pct_pairs": 2.51
+      },
+      {
+        "n_source_files": 5,
+        "n_pairs": 1393,
+        "pct_pairs": 0.87
+      },
+      {
+        "n_source_files": 6,
+        "n_pairs": 155,
+        "pct_pairs": 0.1
+      }
+    ],
+    "top_combinations": [
+      {
+        "source_files": "L",
+        "n_pairs": 47974,
+        "pct_pairs": 29.94
+      },
+      {
+        "source_files": "A",
+        "n_pairs": 30224,
+        "pct_pairs": 18.86
+      },
+      {
+        "source_files": "R",
+        "n_pairs": 13717,
+        "pct_pairs": 8.56
+      },
+      {
+        "source_files": "B",
+        "n_pairs": 7422,
+        "pct_pairs": 4.63
+      },
+      {
+        "source_files": "D",
+        "n_pairs": 6616,
+        "pct_pairs": 4.13
+      },
+      {
+        "source_files": "AL",
+        "n_pairs": 5604,
+        "pct_pairs": 3.5
+      },
+      {
+        "source_files": "V",
+        "n_pairs": 4605,
+        "pct_pairs": 2.87
+      },
+      {
+        "source_files": "H",
+        "n_pairs": 3377,
+        "pct_pairs": 2.11
+      },
+      {
+        "source_files": "AD",
+        "n_pairs": 3098,
+        "pct_pairs": 1.93
+      },
+      {
+        "source_files": "ADHR",
+        "n_pairs": 2715,
+        "pct_pairs": 1.69
+      },
+      {
+        "source_files": "DR",
+        "n_pairs": 2589,
+        "pct_pairs": 1.62
+      },
+      {
+        "source_files": "P",
+        "n_pairs": 2474,
+        "pct_pairs": 1.54
+      },
+      {
+        "source_files": "AR",
+        "n_pairs": 2400,
+        "pct_pairs": 1.5
+      },
+      {
+        "source_files": "DL",
+        "n_pairs": 2390,
+        "pct_pairs": 1.49
+      },
+      {
+        "source_files": "LR",
+        "n_pairs": 2228,
+        "pct_pairs": 1.39
+      }
+    ]
+  },
+  "indian_coverage": {
+    "summary": {
+      "total_unique_ingredients": 1721,
+      "matched_ingredients": 952,
+      "unmatched_ingredients": 769,
+      "matched_names_pct": 55.32,
+      "total_product_mentions": 367010,
+      "matched_product_mentions": 272075,
+      "unmatched_product_mentions": 94935,
+      "matched_mentions_pct": 74.13,
+      "unmatched_with_pubchem_ok": 537,
+      "unmatched_mentions_with_pubchem_ok": 86907,
+      "unmatched_mentions_pubchem_ok_pct_of_unmatched": 91.54
+    },
+    "top_unmatched": [
+      {
+        "ingredient": "aceclofenac",
+        "ingredient_norm": "aceclofenac",
+        "n_products": 9126,
+        "pct_all_mentions": 2.487,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "domperidone",
+        "ingredient_norm": "domperidone",
+        "n_products": 9019,
+        "pct_all_mentions": 2.457,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "methylcobalamin",
+        "ingredient_norm": "methylcobalamin",
+        "n_products": 4060,
+        "pct_all_mentions": 1.106,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "sulbactam",
+        "ingredient_norm": "sulbactam",
+        "n_products": 3858,
+        "pct_all_mentions": 1.051,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "ambroxol",
+        "ingredient_norm": "ambroxol",
+        "n_products": 3462,
+        "pct_all_mentions": 0.943,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "nimesulide",
+        "ingredient_norm": "nimesulide",
+        "n_products": 3393,
+        "pct_all_mentions": 0.924,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "ornidazole",
+        "ingredient_norm": "ornidazole",
+        "n_products": 3362,
+        "pct_all_mentions": 0.916,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "guaifenesin",
+        "ingredient_norm": "guaifenesin",
+        "n_products": 2371,
+        "pct_all_mentions": 0.646,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "thiocolchicoside",
+        "ingredient_norm": "thiocolchicoside",
+        "n_products": 2131,
+        "pct_all_mentions": 0.581,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "tazobactum",
+        "ingredient_norm": "tazobactam",
+        "n_products": 2113,
+        "pct_all_mentions": 0.576,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "etoricoxib",
+        "ingredient_norm": "etoricoxib",
+        "n_products": 2003,
+        "pct_all_mentions": 0.546,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "serratiopeptidase",
+        "ingredient_norm": "serratiopeptidase",
+        "n_products": 1876,
+        "pct_all_mentions": 0.511,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "levosulpiride",
+        "ingredient_norm": "levosulpiride",
+        "n_products": 1760,
+        "pct_all_mentions": 0.48,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "lactobacillus",
+        "ingredient_norm": "lactobacillus",
+        "n_products": 1493,
+        "pct_all_mentions": 0.407,
+        "pubchem_status": "not_found"
+      },
+      {
+        "ingredient": "nandrolone decanoate",
+        "ingredient_norm": "nandrolone decanoate",
+        "n_products": 1478,
+        "pct_all_mentions": 0.403,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "drotaverine",
+        "ingredient_norm": "drotaverine",
+        "n_products": 1258,
+        "pct_all_mentions": 0.343,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "voglibose",
+        "ingredient_norm": "voglibose",
+        "n_products": 1102,
+        "pct_all_mentions": 0.3,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "luliconazole",
+        "ingredient_norm": "luliconazole",
+        "n_products": 1068,
+        "pct_all_mentions": 0.291,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "bromhexine",
+        "ingredient_norm": "bromhexine",
+        "n_products": 1061,
+        "pct_all_mentions": 0.289,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "trypsin",
+        "ingredient_norm": "trypsin",
+        "n_products": 1044,
+        "pct_all_mentions": 0.284,
+        "pubchem_status": "not_found"
+      },
+      {
+        "ingredient": "bromelain",
+        "ingredient_norm": "bromelain",
+        "n_products": 1023,
+        "pct_all_mentions": 0.279,
+        "pubchem_status": "not_found"
+      },
+      {
+        "ingredient": "betahistine",
+        "ingredient_norm": "betahistine",
+        "n_products": 1010,
+        "pct_all_mentions": 0.275,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "aspirin",
+        "ingredient_norm": "aspirin",
+        "n_products": 1009,
+        "pct_all_mentions": 0.275,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "vitamin b6",
+        "ingredient_norm": "vitamin b6",
+        "n_products": 945,
+        "pct_all_mentions": 0.257,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "tricholine citrate",
+        "ingredient_norm": "tricholine",
+        "n_products": 923,
+        "pct_all_mentions": 0.251,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "cilnidipine",
+        "ingredient_norm": "cilnidipine",
+        "n_products": 915,
+        "pct_all_mentions": 0.249,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "teneligliptin",
+        "ingredient_norm": "teneligliptin",
+        "n_products": 876,
+        "pct_all_mentions": 0.239,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "beclometasone",
+        "ingredient_norm": "beclometasone",
+        "n_products": 872,
+        "pct_all_mentions": 0.238,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "vildagliptin",
+        "ingredient_norm": "vildagliptin",
+        "n_products": 848,
+        "pct_all_mentions": 0.231,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "gliclazide",
+        "ingredient_norm": "gliclazide",
+        "n_products": 815,
+        "pct_all_mentions": 0.222,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "piracetam",
+        "ingredient_norm": "piracetam",
+        "n_products": 797,
+        "pct_all_mentions": 0.217,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "mometasone",
+        "ingredient_norm": "mometasone",
+        "n_products": 764,
+        "pct_all_mentions": 0.208,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "citicoline",
+        "ingredient_norm": "citicoline",
+        "n_products": 749,
+        "pct_all_mentions": 0.204,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "diacerein",
+        "ingredient_norm": "diacerein",
+        "n_products": 722,
+        "pct_all_mentions": 0.197,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "oxetacaine",
+        "ingredient_norm": "oxetacaine",
+        "n_products": 691,
+        "pct_all_mentions": 0.188,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "acebrophylline",
+        "ingredient_norm": "acebrophylline",
+        "n_products": 640,
+        "pct_all_mentions": 0.174,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "roxithromycin",
+        "ingredient_norm": "roxithromycin",
+        "n_products": 611,
+        "pct_all_mentions": 0.166,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "divalproex",
+        "ingredient_norm": "divalproex",
+        "n_products": 520,
+        "pct_all_mentions": 0.142,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "etizolam",
+        "ingredient_norm": "etizolam",
+        "n_products": 512,
+        "pct_all_mentions": 0.14,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "povidone iodine",
+        "ingredient_norm": "povidone iodine",
+        "n_products": 494,
+        "pct_all_mentions": 0.135,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "flunarizine",
+        "ingredient_norm": "flunarizine",
+        "n_products": 478,
+        "pct_all_mentions": 0.13,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "lornoxicam",
+        "ingredient_norm": "lornoxicam",
+        "n_products": 475,
+        "pct_all_mentions": 0.129,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "carboxymethylcellulose",
+        "ingredient_norm": "carboxymethylcellulose",
+        "n_products": 440,
+        "pct_all_mentions": 0.12,
+        "pubchem_status": "not_found"
+      },
+      {
+        "ingredient": "cinnarizine",
+        "ingredient_norm": "cinnarizine",
+        "n_products": 429,
+        "pct_all_mentions": 0.117,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "itopride",
+        "ingredient_norm": "itopride",
+        "n_products": 424,
+        "pct_all_mentions": 0.116,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "ethamsylate",
+        "ingredient_norm": "ethamsylate",
+        "n_products": 420,
+        "pct_all_mentions": 0.114,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "sodium valproate",
+        "ingredient_norm": "valproate",
+        "n_products": 411,
+        "pct_all_mentions": 0.112,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "alpha-beta arteether",
+        "ingredient_norm": "alpha-beta arteether",
+        "n_products": 387,
+        "pct_all_mentions": 0.105,
+        "pubchem_status": "not_found"
+      },
+      {
+        "ingredient": "permethrin",
+        "ingredient_norm": "permethrin",
+        "n_products": 383,
+        "pct_all_mentions": 0.104,
+        "pubchem_status": "ok"
+      },
+      {
+        "ingredient": "vitamin d3",
+        "ingredient_norm": "vitamin d3",
+        "n_products": 367,
+        "pct_all_mentions": 0.1,
+        "pubchem_status": "ok"
+      }
+    ]
+  },
+  "pubchem_coverage": {
+    "tables": [
+      {
+        "dataset": "pubchem_ddinter_lookup",
+        "total": 1806,
+        "ok": 1532,
+        "not_found": 272,
+        "other": 2,
+        "other_breakdown": {
+          "failed": 2
+        },
+        "ok_pct": 84.83,
+        "not_found_pct": 15.06
+      },
+      {
+        "dataset": "ddinter_drugs_joined",
+        "total": 1939,
+        "ok": 1652,
+        "not_found": 284,
+        "other": 3,
+        "other_breakdown": {
+          "failed": 3
+        },
+        "ok_pct": 85.2,
+        "not_found_pct": 14.65
+      },
+      {
+        "dataset": "pubchem_indian_lookup",
+        "total": 1721,
+        "ok": 1419,
+        "not_found": 302,
+        "other": 0,
+        "other_breakdown": {},
+        "ok_pct": 82.45,
+        "not_found_pct": 17.55
+      }
+    ],
+    "pair_pre_rdkit_coverage": {
+      "all_pairs_total": 160235,
+      "all_pairs_both_pubchem_ok": 132703,
+      "all_pairs_both_pubchem_ok_pct": 82.82,
+      "known_severity_pairs_total": 130422,
+      "known_severity_pairs_both_pubchem_ok": 103989,
+      "known_severity_pairs_both_pubchem_ok_pct": 79.73
+    },
+    "top_ddinter_no_pubchem_smiles": [
+      {
+        "drug_id": "DDInter856",
+        "name": "Heparin",
+        "lookup_name": "Heparin",
+        "n_partners": 612,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter228",
+        "name": "Brentuximab vedotin",
+        "lookup_name": "Brentuximab vedotin",
+        "n_partners": 463,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter38",
+        "name": "Aldesleukin",
+        "lookup_name": "Aldesleukin",
+        "n_partners": 447,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter1717",
+        "name": "Sucralfate",
+        "lookup_name": "Sucralfate",
+        "n_partners": 413,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter1699",
+        "name": "Somatotropin",
+        "lookup_name": "Somatotropin",
+        "n_partners": 405,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter127",
+        "name": "Asparaginase Escherichia coli",
+        "lookup_name": "Asparaginase Escherichia coli",
+        "n_partners": 395,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter1404",
+        "name": "Pegaspargase",
+        "lookup_name": "Pegaspargase",
+        "n_partners": 378,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter1487",
+        "name": "Polyethylene glycol (3350 with electrolytes)",
+        "lookup_name": "Polyethylene glycol",
+        "n_partners": 374,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter1344",
+        "name": "Opium",
+        "lookup_name": "Opium",
+        "n_partners": 369,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter923",
+        "name": "Infliximab",
+        "lookup_name": "Infliximab",
+        "n_partners": 366,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter342",
+        "name": "Certolizumab pegol",
+        "lookup_name": "Certolizumab pegol",
+        "n_partners": 354,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter27",
+        "name": "Adalimumab",
+        "lookup_name": "Adalimumab",
+        "n_partners": 353,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter687",
+        "name": "Etanercept",
+        "lookup_name": "Etanercept",
+        "n_partners": 352,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter837",
+        "name": "Golimumab",
+        "lookup_name": "Golimumab",
+        "n_partners": 352,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter1907",
+        "name": "Ustekinumab",
+        "lookup_name": "Ustekinumab",
+        "n_partners": 333,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter927",
+        "name": "Inotuzumab ozogamicin",
+        "lookup_name": "Inotuzumab ozogamicin",
+        "n_partners": 317,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter1594",
+        "name": "Rilonacept",
+        "lookup_name": "Rilonacept",
+        "n_partners": 308,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter40",
+        "name": "Alefacept",
+        "lookup_name": "Alefacept",
+        "n_partners": 307,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter94",
+        "name": "Anakinra",
+        "lookup_name": "Anakinra",
+        "n_partners": 307,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter281",
+        "name": "Canakinumab",
+        "lookup_name": "Canakinumab",
+        "n_partners": 305,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter41",
+        "name": "Alemtuzumab",
+        "lookup_name": "Alemtuzumab",
+        "n_partners": 291,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter947",
+        "name": "Interferon beta-1a",
+        "lookup_name": "Interferon beta-1a",
+        "n_partners": 284,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter948",
+        "name": "Interferon beta-1b",
+        "lookup_name": "Interferon beta-1b",
+        "n_partners": 284,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter1321",
+        "name": "Ocrelizumab",
+        "lookup_name": "Ocrelizumab",
+        "n_partners": 279,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter1409",
+        "name": "Peginterferon beta-1a",
+        "lookup_name": "Peginterferon beta-1a",
+        "n_partners": 277,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter1226",
+        "name": "Minoxidil",
+        "lookup_name": "Minoxidil",
+        "n_partners": 273,
+        "pubchem_status": "failed"
+      },
+      {
+        "drug_id": "DDInter1268",
+        "name": "Natalizumab",
+        "lookup_name": "Natalizumab",
+        "n_partners": 271,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter1217",
+        "name": "Miglitol",
+        "lookup_name": "Miglitol",
+        "n_partners": 239,
+        "pubchem_status": "failed"
+      },
+      {
+        "drug_id": "DDInter1663",
+        "name": "Sevelamer",
+        "lookup_name": "Sevelamer",
+        "n_partners": 239,
+        "pubchem_status": "not_found"
+      },
+      {
+        "drug_id": "DDInter607",
+        "name": "Dulaglutide",
+        "lookup_name": "Dulaglutide",
+        "n_partners": 233,
+        "pubchem_status": "not_found"
+      }
+    ]
+  }
+}

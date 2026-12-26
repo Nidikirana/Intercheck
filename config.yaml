@@ -1,0 +1,70 @@
+# InterCheck configuration (paths, fixed seeds, targets, and thresholds)
+# All paths are relative to the intercheck/ project root and resolved via pathlib.
+
+project:
+  name: InterCheck
+  subtitle: Cold-Start-Aware Drug Interaction Severity Prediction with Uncertainty Abstention and Indian Brand-Name Support
+  disclaimer: "Research prototype, not medical advice. A missing record does not mean a combination is safe."
+
+# 3 fixed seeds for reproducible training and evaluation (AGENTS.md)
+seeds:
+  - 42
+  - 123
+  - 2024
+
+paths:
+  data_raw: data/raw
+  ddinter_raw_dir: data/raw/ddinter
+  indian_medicine_raw: data/raw/updated_indian_medicine_data.csv
+  data_processed: data/processed
+  reports: reports
+  ddinter_pairs: data/processed/ddinter_pairs.csv
+  ddinter_drugs: data/processed/ddinter_drugs.csv
+  indian_ingredients: data/processed/indian_ingredients.csv
+  ingredient_match: data/processed/ingredient_match.csv
+  pubchem_ddinter: data/processed/pubchem_ddinter.csv
+  pubchem_indian: data/processed/pubchem_indian.csv
+  drugs_with_structure: data/processed/drugs_with_structure.csv
+
+targets:
+  severity_levels:
+    - Major
+    - Moderate
+    - Minor
+  excluded_severity: Unknown
+  positive_class: Major
+  binary_target_name: is_major
+
+splits:
+  test_drug_fraction: 0.20
+  val_drug_fraction: 0.10
+  tanimoto_near_duplicate_threshold: 0.85
+
+features:
+  morgan_radius: 2
+  morgan_n_bits: 2048
+
+thresholds:
+  # Chosen on validation drugs only during Stage 9 (calibration & abstention)
+  abstention_confidence_min: null
+  target_coverages:
+    - 0.50
+    - 0.70
+    - 0.90
+  # Minimum rapidfuzz score for Stage 11 brand-to-ingredient matching
+  fuzzy_match_min_score: 80
+
+api:
+  cors_origins:
+    - "http://localhost:5173"
+
+expected_stage2_counts:
+  ddinter_pairs: 160235
+  ddinter_drugs: 1939
+  severity_counts:
+    Major: 26914
+    Moderate: 96675
+    Minor: 6833
+    Unknown: 29813
+  indian_ingredients: 1721
+  indian_ingredients_matched: 952

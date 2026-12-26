@@ -1,0 +1,15 @@
+{
+  "stage": "Stage 11 - Indian Brand-Name Layer",
+  "sqlite_index_path": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\data\\processed\\indian_brands.sqlite",
+  "sample_size": 100,
+  "brands_fully_mapped_to_ddinter": 81,
+  "brands_partially_or_fully_mapped": 88,
+  "brand_full_mapping_rate_pct": 81.0,
+  "brand_any_mapping_rate_pct": 88.0,
+  "total_ingredient_slots": 167,
+  "exact_ddinter_matches": 123,
+  "fuzzy_ddinter_matches": 19,
+  "unmatched_ddinter": 25,
+  "ingredient_mapping_rate_pct": 85.03,
+  "hand_check_csv": "C:\\Users\\LENOVO\\Downloads\\intercheck_starter_kit_v2\\intercheck\\reports\\brand_mapping_check_100.csv"
+}

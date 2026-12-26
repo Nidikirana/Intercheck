@@ -1,0 +1,31 @@
+drug_id,name,lookup_name,n_partners,pubchem_status
+DDInter856,Heparin,Heparin,612,not_found
+DDInter228,Brentuximab vedotin,Brentuximab vedotin,463,not_found
+DDInter38,Aldesleukin,Aldesleukin,447,not_found
+DDInter1717,Sucralfate,Sucralfate,413,not_found
+DDInter1699,Somatotropin,Somatotropin,405,not_found
+DDInter127,Asparaginase Escherichia coli,Asparaginase Escherichia coli,395,not_found
+DDInter1404,Pegaspargase,Pegaspargase,378,not_found
+DDInter1487,Polyethylene glycol (3350 with electrolytes),Polyethylene glycol,374,not_found
+DDInter1344,Opium,Opium,369,not_found
+DDInter923,Infliximab,Infliximab,366,not_found
+DDInter342,Certolizumab pegol,Certolizumab pegol,354,not_found
+DDInter27,Adalimumab,Adalimumab,353,not_found
+DDInter687,Etanercept,Etanercept,352,not_found
+DDInter837,Golimumab,Golimumab,352,not_found
+DDInter1907,Ustekinumab,Ustekinumab,333,not_found
+DDInter927,Inotuzumab ozogamicin,Inotuzumab ozogamicin,317,not_found
+DDInter1594,Rilonacept,Rilonacept,308,not_found
+DDInter40,Alefacept,Alefacept,307,not_found
+DDInter94,Anakinra,Anakinra,307,not_found
+DDInter281,Canakinumab,Canakinumab,305,not_found
+DDInter41,Alemtuzumab,Alemtuzumab,291,not_found
+DDInter947,Interferon beta-1a,Interferon beta-1a,284,not_found
+DDInter948,Interferon beta-1b,Interferon beta-1b,284,not_found
+DDInter1321,Ocrelizumab,Ocrelizumab,279,not_found
+DDInter1409,Peginterferon beta-1a,Peginterferon beta-1a,277,not_found
+DDInter1226,Minoxidil,Minoxidil,273,failed
+DDInter1268,Natalizumab,Natalizumab,271,not_found
+DDInter1217,Miglitol,Miglitol,239,failed
+DDInter1663,Sevelamer,Sevelamer,239,not_found
+DDInter607,Dulaglutide,Dulaglutide,233,not_found

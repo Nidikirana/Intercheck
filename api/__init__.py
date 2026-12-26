@@ -1,0 +1,1 @@
+"""InterCheck FastAPI backend package."""
